@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ZhongBaoTech.Apps</name>
+    </assembly>
+    <members>
+        <member name="M:ZhongBaoTech.Apps.Database.GetTable(System.Data.SqlClient.SqlDataReader)">
+            <summary>
+            SqlDataReader转换为table;
+            </summary>
+            <param name="_reader"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.Apps.Database.GetTableWithSchema(System.Data.SqlClient.SqlDataReader)">
+            <summary>
+             SqlDataReader转换为table,为BillForm专用
+            </summary>
+            <param name="_reader"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,183 @@
+﻿body 
+{
+	margin-right:0; margin-bottom:0; margin-left:0; margin-top:0px;
+	font-size:10pt;
+}
+SELECT
+{
+	border:solid 1px #97a5b5;
+	width: 100%;
+	height:23px;
+}
+a.outlogin:link {
+	font-size:12pt;
+    font-weight:bold;
+    color:#4972e7;
+	text-decoration: none;
+}
+a.outlogin:visited {
+	text-decoration: none;
+	font-size:12pt;
+    font-weight:bold;
+    color:#4972e7;
+}
+a.outlogin:hover {
+	text-decoration: none;
+	font-size:12pt;
+    font-weight:bold;
+    color:#4972e7;
+}
+.TopName
+{
+    padding-left:10px;
+    font-size:12pt;
+    font-weight:bold;
+    color:#4972e7;
+    }
+.TopLinkCall
+{
+    padding-left:10px;
+    font-size:18pt;
+    font-weight:bold;
+    color:#4972e7;
+    }
+.titleback
+{
+	background-image:url(Images/tltleback1.gif);
+	height:38px;	
+	}
+.Toptitle
+{
+    color:#ffffff;
+    font-size:14px;
+    height:38px;
+    cursor:pointer;
+    }
+.Toptitle:hover
+{
+	/*background-image:url(Images/titleback1.gif);*/
+	background: #5dc071;
+	height:38px;
+}
+.OwnerToptitle
+{
+    background: #5dc071;
+	color:#ffffff;
+    font-size:14px;
+    height:38px;
+    cursor:pointer;
+    }
+.titlefont
+{
+	font-size:18pt;
+	font-weight:bold;
+	color:#006699;
+	font-family: "Microsoft YaHei" ! important;
+	}
+.loginback
+{
+	background-image:url(Images/bg.jpg);
+	border-radius:10px 0px 0px 10px;
+	}
+.logintable
+{
+	border:solid 1px #97a5b5;
+	border-radius:10px 10px 10px 10px;
+	}
+.fontlogin
+{
+	font-size:18pt;
+	font-weight:bold;
+	color:#97a5b5;
+	}
+.fontloginname
+{
+	font-size:14pt;
+	}
+.txt_yz
+{
+	border: solid 1px #97a5b5;	
+	width:70%;
+	height:30px;
+	}
+.txt_name
+{
+	border: solid 1px #97a5b5;	
+	width:98%;
+	height:30px;
+	}
+.btnlogin
+{
+	font-size:14pt;
+	color:#FFFFFF;
+	background-image:url(Images/login.png);
+	width:90%;
+	border:0px;
+	height:30px;
+	}
+.btnedit
+{
+	background-image:url(Images/btnedit.png);
+	border:0px;
+	cursor:pointer;
+	width:34px;
+	height:34px;
+	}
+.btndelete
+{
+	border:0px;
+	cursor:pointer;
+    background-image:url('Images/btndelete.png');
+    width:34px;
+	height:34px;
+	}
+.text
+{
+	border:solid 1px #333333;
+	height:22px;
+	width:98%;
+	font-size:9pt;
+	}
+.bluebutton{
+    background-color:#4972e7;
+    border:0px;
+    font-size:9pt;
+    color:white;
+    border-radius:5px;
+    height:28px;
+    cursor:pointer;
+}
+.GridView {
+	border-top:solid 1px #6699CC;
+	border-bottom:solid 1px #6699CC;
+	border-right:solid 1px #6699CC;
+	border-left:solid 1px #6699CC;
+}
+.orderbtnselect
+{
+    width:99px;
+    height:29px;
+    border:0px;
+    cursor:pointer;
+    background-image:url(Images/btnselect.gif);
+}
+.NGridViewRow {
+	border-bottom:solid 1px #4972e7;
+}
+.ordergrvheadline
+{
+    border-left:solid 1px #4972e7;
+    border-right:solid 1px #4972e7;
+    border-top:solid 1px #4972e7;
+    background-color:#edf2ff;
+    }
+.ordergrvbodyline
+{
+    border-left:solid 1px #4972e7;
+    border-right:solid 1px #4972e7;
+    background-color:rgba(221, 214, 214, 0.88)
+    }
+.lablemessage{
+    color:red;
+    font-size:14pt;
+}

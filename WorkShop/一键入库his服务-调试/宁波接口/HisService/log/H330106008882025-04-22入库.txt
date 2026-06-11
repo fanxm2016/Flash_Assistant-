@@ -1,0 +1,154 @@
+2025/4/22 15:07:09:&lt;GRIDDATA&gt; 				
+	&lt;DATA&gt; 					
+		&lt;ORDERCODE&gt;857692&lt;/ORDERCODE&gt;
+		&lt;GOODSID&gt;120&lt;/GOODSID&gt;		 					
+		&lt;PROGOODSID&gt;2581&lt;/PROGOODSID&gt;		
+		&lt;GOODSNAME&gt;巴氯芬片&lt;/GOODSNAME&gt;
+		&lt;SPEC&gt;10mg&lt;/SPEC&gt;
+		&lt;PRODUCER&gt;意大利Novartis Farma S.p.A&lt;/PRODUCER&gt;
+		&lt;ORDERAMOUNT&gt;123&lt;/ORDERAMOUNT&gt;
+		&lt;ADDRESSID&gt;888&lt;/ADDRESSID&gt;
+		&lt;PROID&gt;111&lt;/PROID&gt;
+		&lt;HISPRICE&gt;73.21&lt;/HISPRICE&gt;
+		&lt;MEMO&gt;&lt;/MEMO&gt;
+	&lt;/DATA&gt;
+&lt;/GRIDDATA&gt;
+
+2025/4/22 15:11:54:&lt;GRIDDATA&gt; 				
+	&lt;DATA&gt; 					
+		&lt;ORDERCODE&gt;857692&lt;/ORDERCODE&gt;
+		&lt;GOODSID&gt;120&lt;/GOODSID&gt;		 					
+		&lt;PROGOODSID&gt;2581&lt;/PROGOODSID&gt;		
+		&lt;GOODSNAME&gt;巴氯芬片&lt;/GOODSNAME&gt;
+		&lt;SPEC&gt;10mg&lt;/SPEC&gt;
+		&lt;PRODUCER&gt;意大利Novartis Farma S.p.A&lt;/PRODUCER&gt;
+		&lt;ORDERAMOUNT&gt;123&lt;/ORDERAMOUNT&gt;
+		&lt;ADDRESSID&gt;888&lt;/ADDRESSID&gt;
+		&lt;PROID&gt;111&lt;/PROID&gt;
+		&lt;HISPRICE&gt;73.21&lt;/HISPRICE&gt;
+		&lt;MEMO&gt;&lt;/MEMO&gt;
+	&lt;/DATA&gt;
+&lt;/GRIDDATA&gt;
+
+2025/4/22 15:12:24:&lt;GRIDDATA&gt; 				
+	&lt;DATA&gt; 					
+		&lt;ORDERCODE&gt;857692&lt;/ORDERCODE&gt;
+		&lt;GOODSID&gt;120&lt;/GOODSID&gt;		 					
+		&lt;PROGOODSID&gt;2581&lt;/PROGOODSID&gt;		
+		&lt;GOODSNAME&gt;巴氯芬片&lt;/GOODSNAME&gt;
+		&lt;SPEC&gt;10mg&lt;/SPEC&gt;
+		&lt;PRODUCER&gt;意大利Novartis Farma S.p.A&lt;/PRODUCER&gt;
+		&lt;ORDERAMOUNT&gt;123&lt;/ORDERAMOUNT&gt;
+		&lt;ADDRESSID&gt;888&lt;/ADDRESSID&gt;
+		&lt;PROID&gt;111&lt;/PROID&gt;
+		&lt;HISPRICE&gt;73.21&lt;/HISPRICE&gt;
+		&lt;MEMO&gt;&lt;/MEMO&gt;
+	&lt;/DATA&gt;
+&lt;/GRIDDATA&gt;
+
+2025/4/22 15:12:34:&lt;GRIDDATA&gt; 				
+	&lt;DATA&gt; 					
+		&lt;ORDERCODE&gt;857692&lt;/ORDERCODE&gt;
+		&lt;GOODSID&gt;120&lt;/GOODSID&gt;		 					
+		&lt;PROGOODSID&gt;2581&lt;/PROGOODSID&gt;		
+		&lt;GOODSNAME&gt;巴氯芬片&lt;/GOODSNAME&gt;
+		&lt;SPEC&gt;10mg&lt;/SPEC&gt;
+		&lt;PRODUCER&gt;意大利Novartis Farma S.p.A&lt;/PRODUCER&gt;
+		&lt;ORDERAMOUNT&gt;123&lt;/ORDERAMOUNT&gt;
+		&lt;ADDRESSID&gt;888&lt;/ADDRESSID&gt;
+		&lt;PROID&gt;111&lt;/PROID&gt;
+		&lt;HISPRICE&gt;73.21&lt;/HISPRICE&gt;
+		&lt;MEMO&gt;&lt;/MEMO&gt;
+	&lt;/DATA&gt;
+&lt;/GRIDDATA&gt;
+
+2025/4/22 15:20:44:	<GRIDDATA> 				
+		<DATA> 					
+		 	<ORDERCODE>857692</ORDERCODE>
+	 	 	<GOODSID>120</GOODSID>		 					
+	 	 	<PROGOODSID>2581</PROGOODSID>		
+	 	 	<GOODSNAME>巴氯芬片</GOODSNAME>
+	 	 	<SPEC>10mg</SPEC>
+	 	 	<PRODUCER>意大利Novartis Farma S.p.A</PRODUCER>
+	 	 	<ORDERAMOUNT>123</ORDERAMOUNT>
+	 	 	<ADDRESSID>888</ADDRESSID>
+	 	 	<PROID>111</PROID>
+	 	 	<HISPRICE>73.21</HISPRICE>
+	 	 	<MEMO></MEMO>
+		</DATA>
+	</GRIDDATA>
+2025/4/22 15:22:10:	<GRIDDATA> 				
+		<DATA> 					
+		 	<ORDERCODE>857692</ORDERCODE>
+	 	 	<GOODSID>120</GOODSID>		 					
+	 	 	<PROGOODSID>2581</PROGOODSID>		
+	 	 	<GOODSNAME>巴氯芬片</GOODSNAME>
+	 	 	<SPEC>10mg</SPEC>
+	 	 	<PRODUCER>意大利Novartis Farma S.p.A</PRODUCER>
+	 	 	<ORDERAMOUNT>123</ORDERAMOUNT>
+	 	 	<ADDRESSID>888</ADDRESSID>
+	 	 	<PROID>111</PROID>
+	 	 	<HISPRICE>73.21</HISPRICE>
+	 	 	<MEMO></MEMO>
+		</DATA>
+	</GRIDDATA>
+2025/4/22 15:31:47:	<GRIDDATA> 				
+		<DATA> 					
+		 	<ORDERCODE>857692</ORDERCODE>
+	 	 	<GOODSID>120</GOODSID>		 					
+	 	 	<PROGOODSID>2581</PROGOODSID>		
+	 	 	<GOODSNAME>巴氯芬片</GOODSNAME>
+	 	 	<SPEC>10mg</SPEC>
+	 	 	<PRODUCER>意大利Novartis Farma S.p.A</PRODUCER>
+	 	 	<ORDERAMOUNT>123</ORDERAMOUNT>
+	 	 	<ADDRESSID>888</ADDRESSID>
+	 	 	<PROID>111</PROID>
+	 	 	<HISPRICE>73.21</HISPRICE>
+	 	 	<MEMO></MEMO>
+		</DATA>
+	</GRIDDATA>
+2025/4/22 15:32:05:	<GRIDDATA> 				
+		<DATA> 					
+		 	<ORDERCODE>857692</ORDERCODE>
+	 	 	<GOODSID>120</GOODSID>		 					
+	 	 	<PROGOODSID>2581</PROGOODSID>		
+	 	 	<GOODSNAME>巴氯芬片</GOODSNAME>
+	 	 	<SPEC>10mg</SPEC>
+	 	 	<PRODUCER>意大利Novartis Farma S.p.A</PRODUCER>
+	 	 	<ORDERAMOUNT>123</ORDERAMOUNT>
+	 	 	<ADDRESSID>888</ADDRESSID>
+	 	 	<PROID>111</PROID>
+	 	 	<HISPRICE>73.21</HISPRICE>
+	 	 	<MEMO></MEMO>
+		</DATA>
+	</GRIDDATA>
+2025/4/22 15:48:38:	<GRIDDATA> 				
+		<DATA> 					
+		 	<ORDERCODE>857692</ORDERCODE>
+	 	 	<GOODSID>120</GOODSID>		 					
+	 	 	<PROGOODSID>2581</PROGOODSID>		
+	 	 	<GOODSNAME>巴氯芬片</GOODSNAME>
+	 	 	<SPEC>10mg</SPEC>
+	 	 	<PRODUCER>意大利Novartis Farma S.p.A</PRODUCER>
+	 	 	<ORDERAMOUNT>123</ORDERAMOUNT>
+	 	 	<ADDRESSID>888</ADDRESSID>
+	 	 	<PROID>111</PROID>
+	 	 	<HISPRICE>73.21</HISPRICE>
+	 	 	<MEMO></MEMO>
+		</DATA>
+	</GRIDDATA>
+2025/4/22 15:49:42:	<GRIDDATA> 				
+		<DATA> 					
+		 	<ORDERCODE>857692</ORDERCODE>
+	 	 	<GOODSID>120</GOODSID>		 					
+	 	 	<PROGOODSID>2581</PROGOODSID>		
+	 	 	<GOODSNAME>巴氯芬片</GOODSNAME>
+	 	 	<SPEC>10mg</SPEC>
+	 	 	<PRODUCER>意大利Novartis Farma S.p.A</PRODUCER>
+	 	 	<ORDERAMOUNT>123</ORDERAMOUNT>
+	 	 	<ADDRESSID>888</ADDRESSID>
+	 	 	<PROID>111</PROID>
+	 	 	<HISPRICE>73.21</HISPRICE>
+	 	 	<MEMO></MEMO>
+		</DATA>
+	</GRIDDATA>

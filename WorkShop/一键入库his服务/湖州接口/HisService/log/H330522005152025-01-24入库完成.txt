@@ -1,0 +1,53 @@
+2025/1/24 10:22:28:<GRIDDATA>
+                                <DATA>
+<ORDERID>I_S13300002025012309311</ORDERID>
+<RECVAMOUNT>2000.00</RECVAMOUNT>
+</DATA>
+
+
+                                </GRIDDATA>
+2025/1/24 10:25:22:<GRIDDATA>
+                                <DATA>
+<ORDERID>I_S13300002025012306039</ORDERID>
+<RECVAMOUNT>600.00</RECVAMOUNT>
+</DATA>
+
+
+                                </GRIDDATA>
+2025/1/24 10:26:19:<GRIDDATA>
+                                <DATA>
+<ORDERID>I_S13300002025012306035</ORDERID>
+<RECVAMOUNT>240.00</RECVAMOUNT>
+</DATA>
+
+<DATA>
+<ORDERID>I_S13300002025012306036</ORDERID>
+<RECVAMOUNT>120.00</RECVAMOUNT>
+</DATA>
+
+
+                                </GRIDDATA>
+2025/1/24 10:26:32:<GRIDDATA>
+                                <DATA>
+<ORDERID>I_S13300002025012306037</ORDERID>
+<RECVAMOUNT>600.00</RECVAMOUNT>
+</DATA>
+
+
+                                </GRIDDATA>
+2025/1/24 10:49:29:<GRIDDATA>
+                                <DATA>
+<ORDERID>I_S13300002025012306033</ORDERID>
+<RECVAMOUNT>7200.00</RECVAMOUNT>
+</DATA>
+
+
+                                </GRIDDATA>
+2025/1/24 10:50:47:<GRIDDATA>
+                                <DATA>
+<ORDERID>I_S13300002025012306034</ORDERID>
+<RECVAMOUNT>400.00</RECVAMOUNT>
+</DATA>
+
+
+                                </GRIDDATA>

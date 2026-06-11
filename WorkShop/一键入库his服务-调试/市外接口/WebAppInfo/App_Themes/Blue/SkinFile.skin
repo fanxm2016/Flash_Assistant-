@@ -1,0 +1,7 @@
+﻿<asp:GridView SkinId="MyGridView" runat="server" CssClass="GridView" CellSpacing="0" CellPadding="4" EmptyDataText="没有记录">
+	<HeaderStyle  HorizontalAlign="Center" BackColor="#F6F6F6" Font-Size="9pt" Height="25px" CssClass="HeadGridView"/>
+  <AlternatingRowStyle BackColor="#DDEEFE" />
+	<RowStyle HorizontalAlign="Left" Height="22px"  />
+	<FooterStyle BackColor="#ffd3bc" />
+	<SelectedRowStyle BackColor="#FFFF66" />
+</asp:GridView>

@@ -1,0 +1,16 @@
+2025/2/4 15:52:42:<GRIDDATA>
+                                <DATA>
+<ORDERID>I_S13300002025012403316</ORDERID>
+<RECVAMOUNT>150.00</RECVAMOUNT>
+</DATA>
+
+
+                                </GRIDDATA>
+2025/2/4 15:53:47:<GRIDDATA>
+                                <DATA>
+<ORDERID>I_S13300002025012402638</ORDERID>
+<RECVAMOUNT>20.00</RECVAMOUNT>
+</DATA>
+
+
+                                </GRIDDATA>

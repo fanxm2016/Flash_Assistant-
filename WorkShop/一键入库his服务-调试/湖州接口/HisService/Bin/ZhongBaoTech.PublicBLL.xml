@@ -1,0 +1,1641 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ZhongBaoTech.PublicBLL</name>
+    </assembly>
+    <members>
+        <member name="T:ZhongBaoTech.PublicBLL.SystemParaInfo">
+            <summary>
+            系统参数类
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.ReportList.GetPrintListBySearchStr(System.String)">
+            <summary>
+            SELECT * FROM PrintList 
+            WHERE  convert(varchar(10),infoid) + description + filename like '%' + @SearchStr + '%' 
+            </summary>
+            <param name="SearchStr"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.ReportList.GetPrintListByInfoID(System.Int32)">
+            <summary>
+             select * from PrintList where InfoId = @BillType  
+            </summary>
+            <param name="infoid"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.ReportList.AddPrintList(ZhongBaoTech.PublicBLL.ReportInfo)">
+            <summary>
+            add
+            </summary>
+            <param name="info"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.ReportList.UpdatePrintList(ZhongBaoTech.PublicBLL.ReportInfo)">
+            <summary>
+            update
+            </summary>
+            <param name="info"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.ReportList.DeletePrintList(System.Int32)">
+            <summary>
+            根据infoid删除PrintList
+            </summary>
+            <param name="infoid"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.DataGridDispColList.AddDataGridDispCol(ZhongBaoTech.PublicBLL.DataGridDispColInfo)">
+            <summary>
+            Insert
+            </summary>
+            <param name="info"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.DataGridDispColList.UpdateDataGridDispCol(ZhongBaoTech.PublicBLL.DataGridDispColInfo)">
+            <summary>
+            update
+            </summary>
+            <param name="info"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.DataGridDispColList.DeleteDataGridDispCol(System.Int32)">
+            <summary>
+            delete
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillGridColumnsList.GetBillGridColumnsByID(System.Int32)">
+            <summary>一条
+            根据ID返回BillGridColumns
+            select * from v6_BillGridColumns where ID=
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillGridColumnsList.AddBillGridColumns(ZhongBaoTech.PublicBLL.BillGridColumnsInfo)">
+            <summary>
+            Add
+            </summary>
+            <param name="info"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillGridColumnsList.UpdateBillGridColumns(ZhongBaoTech.PublicBLL.BillGridColumnsInfo)">
+            <summary>
+            update
+            </summary>
+            <param name="info"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillGridColumnsList.DeleteBillGridColumns(System.Int32)">
+            <summary>
+            根据ID删除BillGridColumns
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.LogManager.WriteTransLog(System.String)">
+            <summary>
+            记录事务日志
+            </summary>
+            <param name="logstr">传入的事务命令字串</param>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.LogManager.WriteErrLog(System.String)">
+            <summary>
+            记录错误日志
+            </summary>
+            <param name="logstr">传入的错误信息字串</param>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.LogManager.WriteErrLog(System.Data.DataTable)">
+            <summary>
+            记录错误日志
+            </summary>
+            <param name="dtError">传入的错误信息表</param>
+        </member>
+        <member name="P:ZhongBaoTech.PublicBLL.LogManager.TransLogFile">
+             <summary>
+            事务日志的文件名称 
+             </summary>
+        </member>
+        <member name="P:ZhongBaoTech.PublicBLL.LogManager.ErrLogFile">
+            <summary>
+            错误日志的文件名称
+            </summary>
+        </member>
+        <member name="P:ZhongBaoTech.PublicBLL.ReportInfo.InfoType">
+            <summary>
+            保留，没用
+            </summary>
+        </member>
+        <member name="P:ZhongBaoTech.PublicBLL.ReportInfo.QueryType">
+            <summary>
+            查询类型0列表 1单据
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillGridColumnsInfo.Control">
+            <summary>
+            列控件对象
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillGridColumnsInfo.ControlColIndex">
+            <summary>
+            列控件当前所在列
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillGridColumnsInfo.ControlRowIndex">
+            <summary>
+            列控件当前所在行
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillGridColumnsInfo.CodeEdit_ID_ColName">
+            <summary>
+            若为CodeEdit,保存CodeEdit对应ID对应数据库字段
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.MsSqlServerList">
+            <summary>
+            MsSqlServerList
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.MsSqlServerList.GetSysObjectsBySearchStr(System.String)">
+            <summary>
+            GetSysObjectsBySearchStr
+            </summary>
+            <param name="SearchStr"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.MsSqlServerList.GetSyscommentsByID(System.Int32)">
+            <summary>
+            GetSyscommentsByID
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.MsSqlServerList.CreateProcudure(System.String)">
+            <summary>
+            CreateProcudure
+            </summary>
+            <param name="text"></param>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.InfoList">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.InfoList.DefaultValue">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.InfoList.GetInfoList(System.Int32)">
+            <summary>
+            根据InfoID获取InfoData信息，UPID号为0
+            </summary>
+            <param name="pInfoID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.InfoList.GetInfoList(System.Int32,System.Int32,ZhongBaoTech.PublicBLL.INFO_LIST_TYPE)">
+            <summary>
+            获取InfoData信息
+            </summary>
+            <param name="pInfoID"></param>
+            <param name="pUpID"></param>
+            <param name="pType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.InfoList.GetInfoList(System.Int32,System.Int32)">
+            <summary>
+            根据InfoID获取InfoData信息
+            </summary>
+            <param name="pInfoID"></param>
+            <param name="pUpID"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.PubFunc">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.QuotedStr(System.String)">
+            <summary>
+            在string 前后加上'
+            </summary>
+            <param name="str"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.GetFieldInStrByIndex(System.String,System.Int32,System.Char)">
+            <summary>
+            根据索引号及分隔符，从输入字符串查找字段字符串
+            </summary>
+            <param name="FieldsStr">输入字符串FieldsStr格式如下:[fieldname1]xxx,xxx,xxx,xxx ...+分隔符Feild_Seperator+[fieldname2]xxx.xxx.xxx....</param>
+            <param name="Index">索引号</param>
+            <param name="Feild_Seperator">分隔符</param>
+            <returns>字段字符串，无数据返回""</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.GetFieldInStrByName(System.String,System.String,System.Char)">
+            <summary>
+            根据字段名及分隔符，从输入字符串查找字段字符串
+            </summary>
+            <param name="FieldsStr">输入字符串FieldsStr格式如下:[fieldname1]xxx,xxx,xxx,xxx ...+分隔符Feild_Seperator+[fieldname2]xxx.xxx.xxx....</param>
+            <param name="Name">字段名</param>
+            <param name="Feild_Seperator">分隔符</param>
+            <returns>字段字符串，无数据返回""</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.GetFieldInStrByName(System.String,System.String)">
+            <summary>
+            根据字段名，从输入字符串查找字段字符串,分隔符缺省为'^'
+            </summary>
+            <param name="FieldsStr"></param>
+            <param name="Name"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.GetSpellCode(System.String)">
+            <summary>
+            获取拼音码
+            </summary>
+            <param name="Src"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.GetInputStrCodeType(System.String)">
+            <summary>
+            获取输入串类型
+            </summary>
+            <param name="str"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.DivideString(System.String,System.String@,System.String@)">
+            <summary>
+            根据第一个空格，将src分成两个串
+            </summary>
+            <param name="src"></param>
+            <param name="str1"></param>
+            <param name="str2"></param>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.PopFirstWord(System.String@,System.String@,System.String)">
+            <summary>
+            按指定分隔符，取出SerialStr的第一个OutStr，并返回截短了的SerialStr
+            </summary>
+            <param name="SerialStr"></param>
+            <param name="OutStr"></param>
+            <param name="seperator"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.GetSysDate">
+            <summary>
+            获取系统日期
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.BoolValue(System.String)">
+            <summary>
+            以字符串形式传入布尔值并以字符串形式返回，真统一用1，假统一用0表示
+            </summary>
+            <param name="p_BoolVal">传入的布尔值，包括真值 -1、1、True 假值NULL、0、False，其它非零即为真</param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.DateValue(System.String)">
+            <summary>
+            以字符串形式传入日期值并统一以形如"YYYY-MM-DD"的字符串形式返回，其中分隔符可以指定。
+            不合法、NULL、"1900-01-01"的返回指定的无效字符串。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.DateValue(System.String,System.String)">
+            <summary>
+            以字符串形式传入日期值并统一以形如"YYYY-MM-DD"的字符串形式返回，其中分隔符可以指定。
+            不合法、NULL、"1900-01-01"的返回指定的无效字符串。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.DateValue(System.String,System.String,System.String)">
+            <summary>
+            以字符串形式传入日期值并统一以形如"YYYY-MM-DD"的字符串形式返回，其中分隔符可以指定。
+            不合法、NULL、"1900-01-01"的返回指定的无效字符串。
+            </summary>
+            <param name="p_DateVal">日期值</param>
+            <param name="p_ReturnInvalidVal">当指的日期值不合法时返回的字符串，默认""空串</param>
+            <param name="p_SplitChar">YYYY-MM-DD分隔符，默认"-"</param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.IsNum(System.String)">
+            <summary>
+            是否为数字
+            </summary>
+            <param name="p_NumberVal">传入的值</param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.NumValue(System.String)">
+            <summary>
+            以字符串形式传入数字值并统一以字符串形式返回,非数字返回0
+            </summary>
+            <param name="p_NumberVal">传入的值</param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.IsDate(System.String)">
+            <summary>
+            是否为日期
+            </summary>
+            <param name="p_DateVal">传入的值</param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.GetIPAndMAC(System.String@,System.String@,System.String@)">
+            <summary>
+            获取本机信息
+            </summary>
+            <param name="IP"></param>
+            <param name="HostName"></param>
+            <param name="MAC"></param>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.GetReplaceStr(System.String,System.Int32,System.String,System.Int32)">
+            <summary>
+            用FillChar填充SrcStr，到指定Length长度，mode指定是否前填充
+            </summary>
+            <param name="SrcStr"></param>
+            <param name="Length">总长度</param>
+            <param name="FillChar"></param>
+            <param name="Mode">1:FillChar + ResultStr 其他:ResultStr+FillChar </param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.CheckValidDate(System.String)">
+            <summary>
+            检查效期格式
+            </summary>
+            <param name="vstr"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.SetAppSetting(System.String,System.String)">
+            <summary>
+            修改 config文件中的键值，要求键名称配置文件中唯一
+            </summary>
+            <param name="Key">要修改的键名称</param>
+            <param name="value">要设置的值</param>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.EncodeBar(System.Int32,System.String@)">
+            <summary>
+            条形码
+            </summary>
+            <param name="nType"></param>
+            <param name="BarCode"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.PubFunc.WinForm_Result_DT_PreDeal(System.Data.DataTable)">
+            <summary>
+            Winform应用，一般用在交易类，对返回DataTable结果集预处理：有错误显示消息框，并返回false,
+            否则返回TRUE
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.DBMsgForm.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.DBMsgForm.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.DBMsgForm.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.UserInfo">
+            <summary>
+             登陆员工信息
+            </summary>
+        </member>
+        <member name="P:ZhongBaoTech.PublicBLL.UserInfo.Ischoose">
+            <summary>
+            cfm_20050417:业务员开票商品批号选择权
+            </summary>   
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.ShareData">
+            <summary>
+            共享数据
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.ShareData.getdata_forCodeEdit(System.String,System.Boolean)">
+            <summary>
+             获取数据
+            </summary>
+            <param name="sql"></param>
+            <param name="refresh">是否强制刷新</param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.ShareData.getdata_forComboBox(System.String)">
+            <summary>
+             获取数据
+            </summary>
+            <param name="sql"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillOptionList.GetCurrentCode(System.Int32)">
+            <summary>
+            根据Billtype获取票据号
+            </summary>
+            <param name="BillType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillOptionList.GetBillOptions(System.String)">
+            <summary>
+            根据搜索串获取单据信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillOptionList.GetBillOptions(System.Int32)">
+            <summary>
+            获取单据信息
+            </summary>
+            <param name="billtype"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillOptionList.GetBillTypeStatus(System.Int32)">
+            <summary>
+            获取BillTypeStatus
+            </summary>
+            <param name="billtype"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillOptionList.SaveBillOptions(System.Int32,System.String,System.Int32,System.String,System.Int32)">
+            <summary>
+            保存
+            </summary>
+            <param name="BillType"></param>
+            <param name="BillName"></param>
+            <param name="Sequence"></param>
+            <param name="CodePrefix"></param>
+            <param name="CodeCurrent"></param>
+            <param name="CodeLength"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.BillList">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillList.LoadBillHeader(System.Int32,System.Int32)">
+            <summary>
+            获取Bill头数据
+            </summary>
+            <param name="pBillType"></param>
+            <param name="pID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillList.LoadBillItems(System.Int32,System.Int32)">
+            <summary>
+            获取BillGrid内容
+            </summary>
+            <param name="BillType"></param>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillList.LoadBillReferedItems(System.Int32,System.Int32,System.String,System.String)">
+            <summary>
+            获取引用ITEMS
+            </summary>
+            <param name="BillType"></param>
+            <param name="ReferType"></param>
+            <param name="BillIDStr"></param>
+            <param name="ItemIDStr"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillList.GetBillOptions(System.Int32,ZhongBaoTech.PublicBLL.BILL_STATUS,ZhongBaoTech.PublicBLL.BILL_OPMODE)">
+            <summary>
+            加载Bill状态选项
+            </summary>
+            <param name="BillType"></param>
+            <param name="BillStatus"></param>
+            <param name="BillMode"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BillList.GetCurrentBillCodeByBillType(System.Int32)">
+            <summary>
+            根据BillType,获取BillOption中的BillCode
+            </summary>
+            <param name="pBillType">BillType</param>
+            <returns></returns>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.CODE_TYPE">
+            <summary>
+            输入CODE类型：DEFAULT、CODE、NAME、SPELLCODE、NAME、BARCODE、PRICE
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.CODE_TYPE.DEFAULT">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.CODE_TYPE.CODE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.CODE_TYPE.SPELLCODE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.CODE_TYPE.NAME">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.CODE_TYPE.BARCODE">
+            <summary>
+            条形码
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.CODE_TYPE.PRICE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.BILL_OPMODE">
+            <summary>
+            单据操作
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_NONE">
+             <summary>
+            初始状态 
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_NEW">
+            <summary>
+            新增
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_SUBMIT">
+            <summary>
+            提交
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_MODIFY">
+            <summary>
+            修改
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_DELETE">
+            <summary>
+            删除
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_CHECK">
+            <summary>
+            复核
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_PASS">
+            <summary>
+            通过
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_CANCEL">
+            <summary>
+            取消
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_REVERSE">
+            <summary>
+            回滚
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_REFER">
+            <summary>
+            引用
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_OPMODE.BILL_OPMODE_PRINT">
+            <summary>
+            打印
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.BILL_STATUS">
+            <summary>
+            单据状态
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_NONE">
+            <summary>
+            初始
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_TEMP">
+            <summary>
+            临时
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_CANCELD">
+            <summary>
+            已取消
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_WAITCHECK">
+            <summary>
+            待复核
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_WAITPASS">
+            <summary>
+            待通过
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_USE">
+            <summary>
+            正式
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_WAITREVERSE">
+            <summary>
+            待回滚
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_REVERSED">
+            <summary>
+            已回滚
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_REFERED">
+            <summary>
+            已引用
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BILL_STATUS.BILL_STATUS_NOTPASSED">
+            <summary>
+            没通过
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.INFO_LIST_TYPE">
+            <summary>
+            显示方式
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_LIST_TYPE.INFO_LIST_TYPE_NORMAL">
+            <summary>
+            普通
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_LIST_TYPE.INFO_LIST_TYPE_CODE">
+            <summary>
+            Code
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_LIST_TYPE.INFO_LIST_TYPE_NAME">
+            <summary>
+            Name
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_LIST_TYPE.INFO_LIST_TYPE_CODENAME">
+            <summary>
+            Code+Name
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_LIST_TYPE.INFO_LIST_TYPE_SHOWALL">
+            <summary>
+            所有
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_LIST_TYPE.INFO_LIST_TYPE_DISTINCT">
+            <summary>
+            唯一
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_LIST_TYPE.INFO_LIST_TYPE_INPUT">
+            <summary>
+            可输入
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_LIST_TYPE.INFO_LIST_TYPE_BLANK">
+            <summary>
+            有空行
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.INFO_TYPE">
+            <summary>
+            信息类型
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_TYPE.INFO_TYPE_STRING">
+            <summary>
+            string
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_TYPE.INFO_TYPE_NUMERIC">
+            <summary>
+            numeric
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_TYPE.INFO_TYPE_SPECIAL_PASS">
+            <summary>
+            pass
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.INFO_TYPE.INFO_TYPE_YESORNO">
+            <summary>
+            yesno
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.PubInfo">
+            <summary>
+            公共信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.FLOAT_EPESINON">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DISP_SETTED">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PUBLIC">
+            <summary>
+            1000公共信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_EDUCATION">
+             <summary>
+            1001 文化程度
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PROFESSION">
+            <summary>
+            1002职称
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DUTY">
+            <summary>
+            1003职务
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_POLITICS">
+            <summary>
+            1005政治面貌
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PASS">
+            <summary>
+            1006证件类型
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PASS1">
+             <summary>
+            10061 证件类型1
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PASS2">
+            <summary>
+            10062证件类型2
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PASS3">
+            <summary>
+            证件类型3
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PROVINCE">
+            <summary>
+            1007省份
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_POSTCODE">
+            <summary>
+            1008邮政编码
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_CANTON">
+            <summary>
+            1009行政区类型
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_SYSTEM">
+             <summary>
+            1100 系统信息
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_GROUP">
+            <summary>
+            1101业务组别
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_OPERATER">
+            <summary>
+            操作员1102
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_ENTERPRISE">
+            <summary>
+            1200企业信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_BASIC">
+             <summary>
+            1201 基本情况
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DEPARTMENT">
+            <summary>
+            1202部门
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_EMPLOYEE">
+            <summary>
+            1203员工
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_WORKSTATUS">
+            <summary>
+            1204工作状态
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DEPOTSTALL">
+             <summary>
+            1205 货位
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DEPOT_ASSUREMAN">
+             <summary>
+            1207 仓库担保人
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DEPOT">
+            <summary>
+            1209仓库
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DEPOTAREA">
+            <summary>
+            1210货位片区
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DEPOTNAME">
+            <summary>
+            1219仓库名
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DEPOTTOTAL">
+            <summary>
+            1220含总库
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_STALLPROP">
+             <summary>
+            1229 货位性质
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_BUSIDEPT">
+            <summary>
+            1239核算部门
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_ASSUREMAN">
+            <summary>
+            担保人1277
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_GOODS">
+             <summary>
+            1300 商品信息
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_GOODSKIND">
+             <summary>
+            1301 商品大类
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_GOODSCLASS">
+            <summary>
+            1302商品分类
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_GOODSCTRL">
+            <summary>
+            1303商品控制分类
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PHYSICCLASS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DEPOTCLASS">
+             <summary>
+            1305 库存分类
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_GOODSINFO">
+             <summary>
+            1306 商品列表
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_UNIT">
+            <summary>
+            1307计量单位
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_MEDICTYPE">
+            <summary>
+            1309剂型
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_DEPOTNOTE">
+            <summary>
+            1310存储事项
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_GOODSAMOUNT">
+            <summary>
+            商品数量
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_CORPS">
+            <summary>
+            往来单位信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PRODINFO">
+            <summary>
+            供应商信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PRODLEVEL">
+            <summary>
+            供应商等级
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PROVIDER">
+            <summary>
+            供应商1412
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_CORPTYPE">
+            <summary>
+            企业类型
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_CUSTINFO">
+            <summary>
+            客商信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_CREDIT">
+            <summary>
+            信用等级
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_CUSTOM">
+            <summary>
+            客商1422
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_AREACLASS">
+             <summary>
+            客商区域 
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_CLIENT">
+            <summary>
+            客户信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PRODUCER">
+            <summary>
+             厂商
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_BANK">
+            <summary>
+            银行
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_LINKMODE">
+            <summary>
+            联系方式
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_FINANCEBILL">
+            <summary>
+             财务点单票据
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PACTCLAUSE">
+            <summary>
+            合同条款
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_STOCKCLAUSE">
+            <summary>
+            采购条款 
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_SELLCLAUSE">
+            <summary>
+            销售填款
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_STOCKOUTREASON">
+            <summary>
+             退出原因
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_SELLRETREASON">
+            <summary>
+            退货原因
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_QUALITYSTATUS">
+            <summary>
+             质量状况
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_OUTLOOK">
+            <summary>
+             外观状况
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_CHECKRESULT">
+            <summary>
+            验收结论
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_OUTCHECKRESULT">
+            <summary>
+            出库复核结论
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_GOODSRANGETYPE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_CLIENTRANGETYPE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PRICECTRLTYPE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_MSG_REMIND">
+            <summary>
+            消息提示方式  
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_MSG_TIMEUNIT">
+            <summary>
+            时间单位
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_MSG_MESSAGETYPE">
+            <summary>
+            消息类型
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_RECHECK">
+            <summary>
+            复检单单据类型
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_SELLTYPE">
+            <summary>
+            销售类型0:正常销售 1:销售退回 2:销售数量调整 11:销售调价(类型10以上,不统计仓库数量)
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_SELLVOICETYPE">
+            <summary>
+            销售发票类型　０：无税１：含税
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_MOVEOUTTYPE">
+            <summary>
+            配送类型0:正常配送 1:配送退回 2:配送数量调整 11:配送调价(类型10以上,不统计仓库数量)
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_PAYMODE">
+            <summary>
+            支付方式
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_STOCKRANGE">
+             <summary>
+            采购经营范围 
+             </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_SELLRANGE">
+            <summary>
+            销售经营范围
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_BILLSTATUS">
+            <summary>
+            单据状态2151
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_SELLGRANT">
+            <summary>
+            业务员销售权限3002
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PubInfo.INFO_SHOP">
+            <summary>
+            门店5100
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.PRINT_STRING">
+            <summary>
+            PRINT_STRING
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str0">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str1">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str2">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str3">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str4">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str5">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str6">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str7">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str8">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.PRINT_STRING.Str9">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.MenuList">
+            <summary>
+            菜单类
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.MenuList.GetMenuListByPerson(System.Int32)">
+            <summary>
+            根据personLsm获取Menu
+            </summary>
+            <param name="personLsm"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.MenuList.GetMenuByID(System.Int32)">
+            <summary>
+            根据ID返回Menu
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.MenuList.DeleteMenuByID(System.Int32)">
+            <summary>
+            根据菜单号删除菜单
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.MenuList.UpdateMenu(ZhongBaoTech.PublicBLL.MenuInfo)">
+            <summary>
+            更新一条菜单
+            </summary>
+            <param name="info"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.MenuList.InsertMenu(ZhongBaoTech.PublicBLL.MenuInfo)">
+            <summary>
+            插入一条菜单
+            </summary>
+            <param name="info"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.BillOptionInfo">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.BillType">
+            <summary>
+            单据号
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.BillName">
+            <summary>
+            单据名
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.UseCode">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.Sequence">
+            <summary>
+            0:普通CodePrefix+CodeCurrent  
+            3:特别CodePrefix+日期+CodeCurrent
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CodePrefix">
+            <summary>
+            代码前缀
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CurID">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CodeStart">
+            <summary>
+            起始代码
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CodeCurrent">
+            <summary>
+            当前可以使用代码
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CodeLength">
+            <summary>
+            代码固定长度
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CanModify">
+            <summary>
+            可修改
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CanDelete">
+            <summary>
+            可删除
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CanCancel">
+            <summary>
+            可作废
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.NeedCheck">
+            <summary>
+            需复核
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.NeedPass">
+            <summary>
+            需审批
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CanReverse">
+            <summary>
+            可回滚
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.NeedSubmit">
+            <summary>
+            需提交
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.SubmitWhenPrint">
+            <summary>
+            打印时提交
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CanRefer">
+            <summary>
+            可引用
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CanPrint">
+            <summary>
+            可打印
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.ShowIdea">
+            <summary>
+            显示审核信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.Readonly">
+            <summary>
+            只读
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.RowAdd">
+            <summary>
+            可增加行
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.RowDel">
+            <summary>
+            可删除行
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CanSave">
+            <summary>
+            可以保存
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.DefaultButton">
+            <summary>
+            明细跳出到按钮
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.CanRefresh">
+            <summary>
+            可刷新
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.DefaultDepot">
+            <summary>
+            缺省库位
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BillOptionInfo.OpName">
+            <summary>
+            操作名
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.PublicBLL.MenuInfo">
+            <summary>
+            菜单信息
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.FieldDictList.GetFieldDictListBySearchStr(System.String)">
+            <summary>
+            根据搜索串，获取FieldDict集合
+            </summary>
+            <param name="pSearchStr"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.FieldDictList.GetFieldDict(System.String)">
+            <summary>
+            根据FieldName获取一条FieldDict记录
+            </summary>
+            <param name="FieldName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.FieldDictList.DeleteFieldDict(System.String)">
+            <summary>
+            删除一条FieldDict
+            </summary>
+            <param name="FieldName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.FieldDictList.SaveFieldDict(ZhongBaoTech.PublicBLL.FieldDictInfo)">
+             <summary>
+            插入或更新一条FieldDict
+             </summary>
+             <param name="FieldName"></param>
+             <param name="Caption"></param>
+             <returns></returns>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RunCommandMode.RunQuery">
+            <summary>
+            查询，无结果集则导致异常
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RunCommandMode.DoTransNew">
+            <summary>
+            提交事务，返回处理结果集 要求有一条记录， 三列（返回处理码 int, 返回提示信息 string, 返回码 int
+            事务过程的写法参照 PROC_TRANS_MODEL
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RunCommandMode.Post">
+            <summary>
+            提交命令， 无返回
+            </summary>
+        </member>
+        <!-- 对于成员“F:ZhongBaoTech.PublicBLL.RunCommandMode.TransWithResultNew”忽略有格式错误的 XML 注释 -->
+        <member name="F:ZhongBaoTech.PublicBLL.RunCommandMode.TransWithResultOld">
+            <summary>
+            提交事务，返回处理结果集 要求有一条记录， 二列（返回码 int, 返回提示信息 string
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RunCommandMode.DoTransOld">
+            <summary>
+            提交事务，返回处理结果集 要求有一条记录， 二列（返回码 int, 返回提示信息 string
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RunCommandMode.QueryMultiResult">
+            <summary>
+            提交命令，由客户端自行判断结果
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RetProcType.SuccessWithMsg">
+            <summary>
+            成功，显示成功信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RetProcType.SuccessWithNoMsg">
+            <summary>
+            成功，不显示成功信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RetProcType.SuccessNeedConfirm">
+            <summary>
+            成功，显示确认窗口,通过后自动提交,此类方式要求使用参数 @CommitID
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RetProcType.FailWithMsg">
+            <summary>
+            失败， 显示失败信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.RetProcType.FailWithNoMsg">
+            <summary>
+            失败， 不显示失败信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BusiOperator.retCode">
+            <summary>
+            返回码
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BusiOperator.retMsg">
+            <summary>
+            返回信息
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BusiOperator.success">
+            <summary>
+            返回执行是否成功
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.PublicBLL.BusiOperator.results">
+            <summary>
+            返回的结果集集合
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.RunQuery(System.String)">
+            <summary>
+            推荐:运行Sql命令 ，返回结果集
+            </summary>
+            <param name="commandText">sql 命令语句</param>
+            <returns>DataTable,null表示无结果集返回</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.RunQuery(System.String,ZhongBaoTech.TransPara[])">
+            <summary>
+            推荐:运行存储过程带参数查询命令， 返回结果集
+            </summary>
+            <param name="ProcName">存储名称</param>
+            <param name="paras">参数集</param>
+            <returns>DataTable,null表示无结果集返回</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.RunQueryForEdit(System.String)">
+            <summary>
+            运行Sql命令 ，返回结果集,并用于编辑
+            </summary>
+            <param name="commandText"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.MultiQuery(System.String,ZhongBaoTech.TransPara[],System.Boolean,System.Int32)">
+            <summary>
+            推荐：运行Sql指令， 返回多个结果集
+            </summary>
+            <param name="commandText">sql命令或存储过程名</param>
+            <param name="paras">如使用存储过程方式，则传入相关参数集合</param>
+            <param name="logged">是否记日志</param>
+            <param name="ResultCount">结果集数目</param>
+            <returns>数据集合， null表示无结果集</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.GetCommonSqlResult(System.String)">
+            <summary>
+             将淘汰：运行Sql命令 ，返回结果集，，与以前同名方法类似，推荐使用RunQuery
+            </summary>
+            <param name="commandText">sql 命令语句</param>
+            <returns>DataTable,null表示无结果集返回</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.RunCommand(System.String)">
+            <summary>
+            推荐：运行Sql命令，无结果集
+            </summary>
+            <param name="commandText"></param>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.DoSQLOperation(System.String)">
+            <summary>
+            将淘汰：运行Sql指令， 提交业务，并记日志，与以前同名方法类似,推荐DoWithDatabase
+            </summary>
+            <param name="commandText">指令字串</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.DoSQLOperation(System.String,System.Boolean)">
+            <summary>
+            将淘汰： 运行Sql指令， 提交业务，与以前同名方法类似；推荐DoWithDatabase
+            </summary>
+            <param name="commandText">sql指令字串</param>
+            <param name="logged">是否记日志</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.DoBusiness(System.Int32,System.String,System.Data.DataTable)">
+            <summary>
+            预写的业务访问接口，尚未实现
+            </summary>
+            <param name="userID"></param>
+            <param name="busiName"></param>
+            <param name="dtParas"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.DoWithDatabase(System.String,ZhongBaoTech.PublicBLL.RunCommandMode,System.Boolean,ZhongBaoTech.TransPara[],System.Boolean,System.Int32)">
+             <summary>
+            封装了与应用与数据库交互的各种方式及可统一的预处理方法 
+             </summary>
+             <param name="commandText">sql命令或存储过程名</param>
+             <param name="rcm">sql命令的运行模式</param>
+             <param name="logged">是否记日志</param>
+             <param name="paras">如使用存储过程方式，则传入相关参数集合</param>
+             <param name="showMsg">是否显示消息框</param>
+             <param name="ResultCount">结果集数目</param>
+             <returns>BusiOperator对象</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.ShowDBMsg(ZhongBaoTech.PublicBLL.DBMSGMode,System.Data.DataTable,System.Int32)">
+            <summary>
+            显示数据库端返回的提示信息结果
+            </summary>
+            <param name="dmt">消息对话框模式</param>
+            <param name="dt">提示信息结果集</param>
+            <param name="startCol">结果集起始列，主要区分以前的存储过程写法</param>
+            <returns>操作选择结果</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.BusiOperator.IsTrans(ZhongBaoTech.PublicBLL.RunCommandMode)">
+            <summary>
+            判断执行的命令是否是事务， 以决定在出错时是否需要回滚	
+            </summary>
+            <param name="rcm">运行模式</param>
+            <returns>是或否</returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.SystemParaList.GetSystemParaListByID(System.Int32)">
+            <summary>
+            按ID号查找
+            </summary>
+            <param name="pParaID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.SystemParaList.GetSystemParaListByParaName(System.String)">
+            <summary>
+            根据ParaName模糊查询
+            </summary>
+            <param name="ParaName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.SystemParaList.GetSystemParaListAllUsed">
+            <summary>
+            返回全部可用参数
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.SystemParaList.GetSystemParaStr(System.Int32)">
+            <summary>
+            根据ParaID，获取ParaValue,找不到返回""
+            </summary>
+            <param name="pParaID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.SystemParaList.GetSystemParaInt(System.Int32)">
+            <summary>
+            根据ParaID，获取ParaValue,找不到或配置错误返回0
+            </summary>
+            <param name="pParaID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.PublicBLL.SystemParaList.UpdateSystemPara(System.Int32,System.String)">
+            <summary>
+            更新一条系统参数表记录
+            </summary>
+            <param name="ParaID"></param>
+            <param name="ParaValue"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

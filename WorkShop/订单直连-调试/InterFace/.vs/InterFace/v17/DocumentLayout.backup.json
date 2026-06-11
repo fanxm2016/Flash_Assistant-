@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|e:\\mygit\\workshop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\interface\\interface\\api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\interface\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\interface\\sm3utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\sm3utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\interface\\conn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\conn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Form1.cs",
+              "RelativeDocumentMoniker": "InterFace\\Form1.cs",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Form1.cs",
+              "RelativeToolTip": "InterFace\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOgBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T02:49:25.034Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Api.cs",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Api.cs",
+              "RelativeDocumentMoniker": "InterFace\\Api.cs",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Api.cs",
+              "RelativeToolTip": "InterFace\\Api.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAcwAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:12:17.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Conn.cs",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Conn.cs",
+              "RelativeDocumentMoniker": "InterFace\\Conn.cs",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Conn.cs",
+              "RelativeToolTip": "InterFace\\Conn.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAIwAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:18:17.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sm3Utils.cs",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Sm3Utils.cs",
+              "RelativeDocumentMoniker": "InterFace\\Sm3Utils.cs",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Sm3Utils.cs",
+              "RelativeToolTip": "InterFace\\Sm3Utils.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:17:58.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Program.cs",
+              "RelativeDocumentMoniker": "InterFace\\Program.cs",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Program.cs",
+              "RelativeToolTip": "InterFace\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:17:58.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Form1.cs",
+              "RelativeDocumentMoniker": "InterFace\\Form1.cs",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "InterFace\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:13:02.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "InterFace\\Form1.Designer.cs",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u8BA2\u5355\u76F4\u8FDE-\u8C03\u8BD5\\InterFace\\InterFace\\Form1.Designer.cs",
+              "RelativeToolTip": "InterFace\\Form1.Designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwHEBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:12:27.362Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

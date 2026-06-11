@@ -1,0 +1,145 @@
+2025/3/31 14:38:41:<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/">    <soapenv:Header/>    <soapenv:Body>       <tem:UpOrders>          <!--Optional:-->          <tem:UserName>H33022500696</tem:UserName>          <!--Optional:-->          <tem:PassWord>123456</tem:PassWord>          <!--Optional:-->          <tem:StrXml>           <![CDATA[        		 <GRIDDATA> 				<DATA> 					<ORDERCODE>12345</ORDERCODE>	 					<GOODSID>113190</GOODSID>		 					<PROGOODSID>9322</PROGOODSID>		 					<GOODSNAME>复方α-酮酸片</ GOODSNAME >	 					<SPEC>0.63g</SPEC>		 					<PRODUCER>河北天成药业股份有限公司</ PRODUCER >	 					<ORDERAMOUNT>30</ORDERAMOUNT>		 					<ADDRESSID>1</ADDRESSID>		 					<PROID></PROID>		 					<MEMO></MEMO>		 				</DATA> 			</GRIDDATA>           ]]>           </tem:StrXml>       </tem:UpOrders>    </soapenv:Body> </soapenv:Envelope>
+2025/3/31 14:38:56:<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/">    <soapenv:Header/>    <soapenv:Body>       <tem:UpOrders>          <!--Optional:-->          <tem:UserName>H33022500696</tem:UserName>          <!--Optional:-->          <tem:PassWord>123456</tem:PassWord>          <!--Optional:-->          <tem:StrXml>           <![CDATA[        	<GRIDDATA> 				<DATA> 					<ORDERCODE>12345</ORDERCODE>	 					<GOODSID>113190</GOODSID>		 					<PROGOODSID>9322</PROGOODSID>		 					<GOODSNAME>复方α-酮酸片</ GOODSNAME >	 					<SPEC>0.63g</SPEC>		 					<PRODUCER>河北天成药业股份有限公司</ PRODUCER >	 					<ORDERAMOUNT>30</ORDERAMOUNT>		 					<ADDRESSID>1</ADDRESSID>		 					<PROID></PROID>		 					<MEMO></MEMO>		 				</DATA> 			</GRIDDATA>           ]]>           </tem:StrXml>       </tem:UpOrders>    </soapenv:Body> </soapenv:Envelope>
+2025/3/31 14:39:13:<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/">    <soapenv:Header/>    <soapenv:Body>       <tem:UpOrders>          <!--Optional:-->          <tem:UserName>H33022500696</tem:UserName>          <!--Optional:-->          <tem:PassWord>123456</tem:PassWord>          <!--Optional:-->          <tem:StrXml>           <![CDATA[        	<GRIDDATA> 				<DATA> 					<ORDERCODE>12345</ORDERCODE>	 					<GOODSID>113190</GOODSID>		 					<PROGOODSID>9322</PROGOODSID>		 					<GOODSNAME>复方α-酮酸片</ GOODSNAME >	 					<SPEC>0.63g</SPEC>		 					<PRODUCER>河北天成药业股份有限公司</ PRODUCER >	 					<ORDERAMOUNT>30</ORDERAMOUNT>		 					<ADDRESSID>1</ADDRESSID>		 					<PROID></PROID>		 					<MEMO></MEMO>		 				</DATA> 			</GRIDDATA>           ]]>          </tem:StrXml>       </tem:UpOrders>    </soapenv:Body> </soapenv:Envelope>
+2025/3/31 14:39:26: <![CDATA[        	<GRIDDATA> 				<DATA> 					<ORDERCODE>12345</ORDERCODE>	 					<GOODSID>113190</GOODSID>		 					<PROGOODSID>9322</PROGOODSID>		 					<GOODSNAME>复方α-酮酸片</ GOODSNAME >	 					<SPEC>0.63g</SPEC>		 					<PRODUCER>河北天成药业股份有限公司</ PRODUCER >	 					<ORDERAMOUNT>30</ORDERAMOUNT>		 					<ADDRESSID>1</ADDRESSID>		 					<PROID></PROID>		 					<MEMO></MEMO>		 				</DATA> 			</GRIDDATA>           ]]>
+2025/3/31 14:39:47:	       	<GRIDDATA> 					<DATA> 						<ORDERCODE>12345</ORDERCODE>	 						<GOODSID>113190</GOODSID>		 						<PROGOODSID>9322</PROGOODSID>		 						<GOODSNAME>复方α-酮酸片</ GOODSNAME >	 						<SPEC>0.63g</SPEC>		 						<PRODUCER>河北天成药业股份有限公司</ PRODUCER >	 						<ORDERAMOUNT>30</ORDERAMOUNT>		 						<ADDRESSID>1</ADDRESSID>		 						<PROID></PROID>		 						<MEMO></MEMO>		 					</DATA> 				</GRIDDATA>
+2025/3/31 14:41:55:       		 <GRIDDATA>
+				<DATA>
+					<ORDERCODE>I_S13300002024092508706</ORDERCODE>	
+					<GOODSID>11591</GOODSID>		
+					<PROGOODSID>1188</PROGOODSID>		
+					<GOODSNAME>蔗糖铁注射液</ GOODSNAME >	
+					<SPEC>5ml:0.1g(以Fe计)</SPEC>		
+					<PRODUCER>山西普德药业有限公司</ PRODUCER >	
+					<ORDERAMOUNT>30</ORDERAMOUNT>		
+					<ADDRESSID>1</ADDRESSID>		
+					<PROID></PROID>		
+					<MEMO></MEMO>		
+				</DATA>
+			</GRIDDATA>
+2025/3/31 14:42:26:      	<GRIDDATA>
+				<DATA>
+						<ORDERCODE>12345</ORDERCODE>	
+						<GOODSID>113190</GOODSID>		
+						<PROGOODSID>9322</PROGOODSID>		
+						<GOODSNAME>复方α-酮酸片</ GOODSNAME >	
+						<SPEC>0.63g</SPEC>		
+						<PRODUCER>河北天成药业股份有限公司</ PRODUCER >	
+						<ORDERAMOUNT>30</ORDERAMOUNT>		
+						<ADDRESSID>1</ADDRESSID>		
+						<PROID></PROID>		
+						<MEMO></MEMO>		
+				</DATA>
+			</GRIDDATA>
+2025/3/31 14:42:30:      	<GRIDDATA>
+				<DATA>
+						<ORDERCODE>12345</ORDERCODE>	
+						<GOODSID>113190</GOODSID>		
+						<PROGOODSID>9322</PROGOODSID>		
+						<GOODSNAME>复方α-酮酸片</ GOODSNAME >	
+						<SPEC>0.63g</SPEC>		
+						<PRODUCER>河北天成药业股份有限公司</ PRODUCER >	
+						<ORDERAMOUNT>30</ORDERAMOUNT>		
+						<ADDRESSID>1</ADDRESSID>		
+						<PROID></PROID>		
+						<MEMO></MEMO>		
+				</DATA>
+			</GRIDDATA>
+2025/3/31 14:44:15:       	<GRIDDATA>
+				<DATA>
+					<ORDERCODE>12345</ORDERCODE>	
+					<GOODSID>113190</GOODSID>		
+					<PROGOODSID>9322</PROGOODSID>		
+					<GOODSNAME>复方α-酮酸片</ GOODSNAME >	
+					<SPEC>0.63g</SPEC>		
+					<PRODUCER>河北天成药业股份有限公司</ PRODUCER >	
+					<ORDERAMOUNT>30</ORDERAMOUNT>		
+					<ADDRESSID>1</ADDRESSID>		
+					<PROID></PROID>		
+					<MEMO></MEMO>			
+				</DATA>
+			</GRIDDATA>
+2025/3/31 14:44:22:       	<GRIDDATA>
+				<DATA>
+					<ORDERCODE>12345</ORDERCODE>	
+					<GOODSID>113190</GOODSID>		
+					<PROGOODSID>9322</PROGOODSID>		
+					<GOODSNAME>复方α-酮酸片</ GOODSNAME >	
+					<SPEC>0.63g</SPEC>		
+					<PRODUCER>河北天成药业股份有限公司</ PRODUCER >	
+					<ORDERAMOUNT>30</ORDERAMOUNT>		
+					<ADDRESSID>1</ADDRESSID>		
+					<PROID></PROID>		
+					<MEMO></MEMO>			
+				</DATA>
+			</GRIDDATA>
+2025/3/31 14:46:29:<GRIDDATA>
+	<DATA>
+		<ORDERCODE>12345</ORDERCODE>	
+		<GOODSID>113190</GOODSID>
+		<PROGOODSID>9322</PROGOODSID>
+		<GOODSNAME>复方α-酮酸片</GOODSNAME >
+		<SPEC>0.63g</SPEC>
+		<PRODUCER>河北天成药业股份有限公司</PRODUCER >
+		<ORDERAMOUNT>30</ORDERAMOUNT>
+		<ADDRESSID>1</ADDRESSID>
+		<PROID></PROID>	
+		<MEMO></MEMO>			
+	</DATA>
+</GRIDDATA>
+2025/3/31 14:57:28:<GRIDDATA>
+	<DATA>
+		<ORDERCODE>12345</ORDERCODE>	
+		<GOODSID>113190</GOODSID>
+		<PROGOODSID>9322</PROGOODSID>
+		<GOODSNAME>复方α-酮酸片</GOODSNAME >
+		<SPEC>0.63g</SPEC>
+		<PRODUCER>河北天成药业股份有限公司</PRODUCER >
+		<ORDERAMOUNT>30</ORDERAMOUNT>
+		<ADDRESSID>1</ADDRESSID>
+		<PROID></PROID>	
+		<MEMO></MEMO>			
+	</DATA>
+</GRIDDATA>
+2025/3/31 14:57:57:<GRIDDATA>
+	<DATA>
+		<ORDERCODE>12345</ORDERCODE>	
+		<GOODSID>113190</GOODSID>
+		<PROGOODSID>9322</PROGOODSID>
+		<GOODSNAME>复方α-酮酸片</GOODSNAME >
+		<SPEC>0.63g</SPEC>
+		<PRODUCER>河北天成药业股份有限公司</PRODUCER >
+		<ORDERAMOUNT>30</ORDERAMOUNT>
+		<ADDRESSID>1</ADDRESSID>
+		<PROID></PROID>	
+		<MEMO></MEMO>			
+	</DATA>
+</GRIDDATA>
+2025/3/31 14:58:15:<GRIDDATA>
+	<DATA>
+		<ORDERCODE>12346</ORDERCODE>	
+		<GOODSID>113190</GOODSID>
+		<PROGOODSID>9322</PROGOODSID>
+		<GOODSNAME>复方α-酮酸片</GOODSNAME >
+		<SPEC>0.63g</SPEC>
+		<PRODUCER>河北天成药业股份有限公司</PRODUCER >
+		<ORDERAMOUNT>30</ORDERAMOUNT>
+		<ADDRESSID>1</ADDRESSID>
+		<PROID></PROID>	
+		<MEMO></MEMO>			
+	</DATA>
+</GRIDDATA>
+2025/3/31 15:21:15:<GRIDDATA>
+	<DATA>
+		<ORDERCODE>12347</ORDERCODE>	
+		<GOODSID>113190</GOODSID>
+		<PROGOODSID>9322</PROGOODSID>
+		<GOODSNAME>复方α-酮酸片</GOODSNAME >
+		<SPEC>0.63g</SPEC>
+		<PRODUCER>河北天成药业股份有限公司</PRODUCER >
+		<ORDERAMOUNT>30</ORDERAMOUNT>
+		<ADDRESSID>1</ADDRESSID>
+		<PROID></PROID>	
+		<MEMO></MEMO>			
+	</DATA>
+</GRIDDATA>

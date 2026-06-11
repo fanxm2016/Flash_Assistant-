@@ -1,0 +1,592 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ZhongBaoTech.SystemForm</name>
+    </assembly>
+    <members>
+        <member name="T:ZhongBaoTech.SystemForm.frmPubEdit">
+            <summary>
+            编辑模板
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubEdit.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubEdit.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubEdit.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubEdit.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubEdit.panel2">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubEdit.cmd_Cancel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubEdit.cmd_Save">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmFieldDictList">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmPubList">
+            <summary>
+            编辑列表模板
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubList.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubList.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubList.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubList.panel2">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubList.cmd_Refresh">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubList.cmd_Exit">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubList.cmd_Add">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubList.cmd_Del">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubList.cmd_Modify">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubList.cmd_Export">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubList.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmFieldDictList.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmFieldDictList.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmFieldDictList.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmFieldDictList.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmFieldDictEdit">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmFieldDictEdit.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmFieldDictEdit.Modify(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="pFieldName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmFieldDictEdit.Add">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmFieldDictEdit.AddCopy(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="pFieldName"></param>
+            <returns></returns>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmFieldDictEdit.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmFieldDictEdit.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmFieldDictEdit.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmBillOptionsEdit">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmBillOptionsEdit.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmBillOptionsEdit.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmBillOptionsEdit.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmBillOptionsEdit.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmBillOptionsEdit.Modify(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="billtype"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmBillOptionsEdit.Add">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmBillOptionsEdit.AddCopy(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="billtype"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmSqlEdit">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmPubListEdit">
+            <summary>
+            列表并编辑模板
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.w_EidtFlag">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubListEdit.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubListEdit.CmdEnable(System.Boolean)">
+            <summary>
+            
+            </summary>
+            <param name="p_YesNo"></param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubListEdit.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmPubListEdit.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.toolTip1">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.cmd_Modify">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.cmd_Del">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.cmd_Save">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.cmd_Add">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.cmd_Exit">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.cmd_Cancel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.panel2">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmPubListEdit.cmd_Refresh">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmSqlEdit.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmSqlEdit.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmSqlEdit.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmSqlEdit.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmWinBillGridEdit">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmWinBillGridEdit.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinBillGridEdit.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinBillGridEdit.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinBillGridEdit.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinBillGridEdit.Modify(ZhongBaoTech.PublicBLL.BillGridColumnsInfo)">
+            <summary>
+            Modify
+            </summary>
+            <param name="pinfo"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinBillGridEdit.Add">
+            <summary>
+            Add
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinBillGridEdit.AddCopy(ZhongBaoTech.PublicBLL.BillGridColumnsInfo)">
+            <summary>
+            AddCopy
+            </summary>
+            <param name="pinfo"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmMenuEdit">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmMenuEdit.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmMenuEdit.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmMenuEdit.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmMenuEdit.#ctor">
+            <summary>
+            
+            </summary>      
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmMenuEdit.ShowForm(System.String,System.Int32@)">
+            <summary>
+            显示菜单选择窗体
+            </summary>
+            <param name="caption"></param>
+            <param name="menuid"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmBillOptions">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmBillOptions.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmBillOptions.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmBillOptions.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmBillOptions.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmWinList">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmWinList.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinList.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinList.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinList.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmReportDesign">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmReportDesign.FileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmReportDesign.Memo">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmReportDesign.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmReportDesign.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmReportDesign.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmReportDesign.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmWinDBGridEdit">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmWinDBGridEdit.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinDBGridEdit.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinDBGridEdit.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinDBGridEdit.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinDBGridEdit.Modify(ZhongBaoTech.PublicBLL.DataGridDispColInfo)">
+            <summary>
+            
+            </summary>
+            <param name="pinfo"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinDBGridEdit.Add">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmWinDBGridEdit.AddCopy(ZhongBaoTech.PublicBLL.DataGridDispColInfo)">
+            <summary>
+            
+            </summary>
+            <param name="pinfo"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ZhongBaoTech.SystemForm.frmReportEdit">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:ZhongBaoTech.SystemForm.frmReportEdit.components">
+            <summary>
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmReportEdit.Dispose(System.Boolean)">
+            <summary>
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmReportEdit.InitializeComponent">
+            <summary>
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmReportEdit.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ZhongBaoTech.SystemForm.frmReportEdit.selectreport(System.String,ZhongBaoTech.PublicBLL.ReportInfo@)">
+            <summary>
+            调用报表模块，选择报表
+            </summary>
+            <param name="reportid"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\Confirmation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Confirmation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\CorpGoodsInfo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GoodsInfo\\CorpGoodsInfo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\OrderList.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GoodsInfo\\OrderList.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\OrderList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GoodsInfo\\OrderList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\CorpGoodsInfo.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GoodsInfo\\CorpGoodsInfo.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\Dpv_CorpCorpInfo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GoodsInfo\\Dpv_CorpCorpInfo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\CorpGoodsInfoEdit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GoodsInfo\\CorpGoodsInfoEdit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\UseInfo\\PassWord.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UseInfo\\PassWord.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Confirmation.aspx",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\Confirmation.aspx",
+              "RelativeDocumentMoniker": "Confirmation.aspx",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\Confirmation.aspx",
+              "RelativeToolTip": "Confirmation.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-11T06:39:12.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderList.aspx.cs",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\OrderList.aspx.cs",
+              "RelativeDocumentMoniker": "GoodsInfo\\OrderList.aspx.cs",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\OrderList.aspx.cs",
+              "RelativeToolTip": "GoodsInfo\\OrderList.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:51:31.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderList.aspx",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\OrderList.aspx",
+              "RelativeDocumentMoniker": "GoodsInfo\\OrderList.aspx",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\OrderList.aspx",
+              "RelativeToolTip": "GoodsInfo\\OrderList.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-11T05:51:19.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dpv_CorpCorpInfo.aspx",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\Dpv_CorpCorpInfo.aspx",
+              "RelativeDocumentMoniker": "GoodsInfo\\Dpv_CorpCorpInfo.aspx",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\Dpv_CorpCorpInfo.aspx",
+              "RelativeToolTip": "GoodsInfo\\Dpv_CorpCorpInfo.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-11T05:41:45.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CorpGoodsInfoEdit.aspx",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\CorpGoodsInfoEdit.aspx",
+              "RelativeDocumentMoniker": "GoodsInfo\\CorpGoodsInfoEdit.aspx",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\CorpGoodsInfoEdit.aspx",
+              "RelativeToolTip": "GoodsInfo\\CorpGoodsInfoEdit.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-11T05:41:34.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CorpGoodsInfo.aspx.cs",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\CorpGoodsInfo.aspx.cs",
+              "RelativeDocumentMoniker": "GoodsInfo\\CorpGoodsInfo.aspx.cs",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\CorpGoodsInfo.aspx.cs",
+              "RelativeToolTip": "GoodsInfo\\CorpGoodsInfo.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:40:05.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CorpGoodsInfo.aspx",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\CorpGoodsInfo.aspx",
+              "RelativeDocumentMoniker": "GoodsInfo\\CorpGoodsInfo.aspx",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\GoodsInfo\\CorpGoodsInfo.aspx",
+              "RelativeToolTip": "GoodsInfo\\CorpGoodsInfo.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-25T08:24:25.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\Login.aspx",
+              "RelativeDocumentMoniker": "Login.aspx",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\Login.aspx",
+              "RelativeToolTip": "Login.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-25T07:46:00.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PassWord.aspx",
+              "DocumentMoniker": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\UseInfo\\PassWord.aspx",
+              "RelativeDocumentMoniker": "UseInfo\\PassWord.aspx",
+              "ToolTip": "E:\\mygit\\WorkShop\\\u4E00\u952E\u5165\u5E93his\u670D\u52A1\\WebAppInfo\\UseInfo\\PassWord.aspx",
+              "RelativeToolTip": "UseInfo\\PassWord.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-25T07:46:07.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

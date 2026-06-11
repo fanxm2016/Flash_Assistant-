@@ -1,0 +1,24 @@
+﻿body {
+}
+.setclassView{
+    background-color:midnightblue;
+    font-size:14px;
+    font-weight:bold;
+    color:white;
+}
+a.setclassViewtow:link {
+	color: #222222;
+	text-decoration: none;
+}
+a.setclassViewtow:visited {
+	text-decoration: none;
+	color: #222222;
+}
+a.setclassViewtow:hover {
+	text-decoration: underline;
+	color:Blue;
+}
+.setclassRinghtline{
+    border-right:solid 1px #cccccc;
+    border-bottom:solid 1px #cccccc;
+}

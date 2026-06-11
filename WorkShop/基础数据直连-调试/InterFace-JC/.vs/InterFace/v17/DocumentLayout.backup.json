@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|d:\\vs2022\\workshop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\interface-jc\\interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\conn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\conn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\dosql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\dosql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\sm3utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\sm3utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\interface\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E16A7712-077C-4FE5-AFEC-AAC9180FEE9E}|InterFace\\InterFace.csproj|solutionrelative:interface\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|InterFace||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Form1.cs",
+              "RelativeDocumentMoniker": "InterFace\\Form1.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Form1.cs*",
+              "RelativeToolTip": "InterFace\\Form1.cs*",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAAAOEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:18:27.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "InterFace\\Form1.Designer.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Form1.Designer.cs*",
+              "RelativeToolTip": "InterFace\\Form1.Designer.cs*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswGgBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:18:03.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DoSql.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\DoSql.cs",
+              "RelativeDocumentMoniker": "InterFace\\DoSql.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\DoSql.cs",
+              "RelativeToolTip": "InterFace\\DoSql.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:06:35.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Sm3Utils.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Sm3Utils.cs",
+              "RelativeDocumentMoniker": "InterFace\\Sm3Utils.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Sm3Utils.cs",
+              "RelativeToolTip": "InterFace\\Sm3Utils.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:06:08.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Token.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Token.cs",
+              "RelativeDocumentMoniker": "InterFace\\Token.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Token.cs",
+              "RelativeToolTip": "InterFace\\Token.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:06:09.788Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Conn.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Conn.cs",
+              "RelativeDocumentMoniker": "InterFace\\Conn.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Conn.cs",
+              "RelativeToolTip": "InterFace\\Conn.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAQwAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:06:29.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Form1.cs",
+              "RelativeDocumentMoniker": "InterFace\\Form1.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Form1.cs [\u8BBE\u8BA1]*",
+              "RelativeToolTip": "InterFace\\Form1.cs [\u8BBE\u8BA1]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:06:02.044Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Api.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Api.cs",
+              "RelativeDocumentMoniker": "InterFace\\Api.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Api.cs",
+              "RelativeToolTip": "InterFace\\Api.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAcwAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:06:41.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\App.config",
+              "RelativeDocumentMoniker": "InterFace\\App.config",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\App.config",
+              "RelativeToolTip": "InterFace\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-26T06:06:00.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Program.cs",
+              "RelativeDocumentMoniker": "InterFace\\Program.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Program.cs",
+              "RelativeToolTip": "InterFace\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:06:06.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserInfo.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\UserInfo.cs",
+              "RelativeDocumentMoniker": "InterFace\\UserInfo.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\UserInfo.cs",
+              "RelativeToolTip": "InterFace\\UserInfo.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAqwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:06:13.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "InterFace\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "InterFace\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:06:46.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InterFace",
+              "DocumentMoniker": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\InterFace.csproj",
+              "RelativeDocumentMoniker": "InterFace\\InterFace.csproj",
+              "ToolTip": "D:\\VS2022\\WorkShop\\\u57FA\u7840\u6570\u636E\u76F4\u8FDE-\u8C03\u8BD5\\InterFace-JC\\InterFace\\InterFace.csproj",
+              "RelativeToolTip": "InterFace\\InterFace.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-26T06:05:52.715Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

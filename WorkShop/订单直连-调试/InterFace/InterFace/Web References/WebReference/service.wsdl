@@ -1,0 +1,1515 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="HelloWorld">
+        <s:complexType />
+      </s:element>
+      <s:element name="HelloWorldResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="HelloWorldResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="V6_Login">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PassWord" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="V6_LoginResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="V6_LoginResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GETPERSON">
+        <s:complexType />
+      </s:element>
+      <s:element name="GETPERSONResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GETPERSONResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PT_JK_BTNCORPGOODSINFO">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="orderXML" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PT_JK_BTNCORPGOODSINFOResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PT_JK_BTNCORPGOODSINFOResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_CORPGOODSINFO">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Parastr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_CORPGOODSINFOResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="QN_CORPGOODSINFOResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BTN_HISGOODSINFO">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Items" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BTN_HISGOODSINFOResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BTN_HISGOODSINFOResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="JK_BTNADDRESS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Items" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="JK_BTNADDRESSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="JK_BTNADDRESSResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_CORPADDRESS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_CORPADDRESSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="QN_CORPADDRESSResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BTN_HISADDRESSINFO">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Items" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BTN_HISADDRESSINFOResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BTN_HISADDRESSINFOResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_CORPCORPINFO">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Parastr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_CORPCORPINFOResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="QN_CORPCORPINFOResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BTN_HISCORPINFO">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Items" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BTN_HISCORPINFOResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BTN_HISCORPINFOResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_TBR_ORDERS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Parastr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="WebPar" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_TBR_ORDERSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="QN_TBR_ORDERSResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PT_JK_BTNRETURNORDERNO">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Opcode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Items" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PT_JK_BTNRETURNORDERNOResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PT_JK_BTNRETURNORDERNOResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_TBR_ORDERS_QR">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_TBR_ORDERS_QRResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="QN_TBR_ORDERS_QRResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PT_JK_BTNSETORDERQR">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Items" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PT_JK_BTNSETORDERQRResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PT_JK_BTNSETORDERQRResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_GETORDERATION">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Par" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="WebPar" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="QN_GETORDERATIONResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="QN_GETORDERATIONResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PT_JK_BTNORDERRETURNADD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Items" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PT_JK_BTNORDERRETURNADDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PT_JK_BTNORDERRETURNADDResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BTN_EDITPASS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Items" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BTN_EDITPASSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BTN_EDITPASSResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="HelloWorldSoapIn">
+    <wsdl:part name="parameters" element="tns:HelloWorld" />
+  </wsdl:message>
+  <wsdl:message name="HelloWorldSoapOut">
+    <wsdl:part name="parameters" element="tns:HelloWorldResponse" />
+  </wsdl:message>
+  <wsdl:message name="V6_LoginSoapIn">
+    <wsdl:part name="parameters" element="tns:V6_Login" />
+  </wsdl:message>
+  <wsdl:message name="V6_LoginSoapOut">
+    <wsdl:part name="parameters" element="tns:V6_LoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="GETPERSONSoapIn">
+    <wsdl:part name="parameters" element="tns:GETPERSON" />
+  </wsdl:message>
+  <wsdl:message name="GETPERSONSoapOut">
+    <wsdl:part name="parameters" element="tns:GETPERSONResponse" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNCORPGOODSINFOSoapIn">
+    <wsdl:part name="parameters" element="tns:PT_JK_BTNCORPGOODSINFO" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNCORPGOODSINFOSoapOut">
+    <wsdl:part name="parameters" element="tns:PT_JK_BTNCORPGOODSINFOResponse" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPGOODSINFOSoapIn">
+    <wsdl:part name="parameters" element="tns:QN_CORPGOODSINFO" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPGOODSINFOSoapOut">
+    <wsdl:part name="parameters" element="tns:QN_CORPGOODSINFOResponse" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISGOODSINFOSoapIn">
+    <wsdl:part name="parameters" element="tns:BTN_HISGOODSINFO" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISGOODSINFOSoapOut">
+    <wsdl:part name="parameters" element="tns:BTN_HISGOODSINFOResponse" />
+  </wsdl:message>
+  <wsdl:message name="JK_BTNADDRESSSoapIn">
+    <wsdl:part name="parameters" element="tns:JK_BTNADDRESS" />
+  </wsdl:message>
+  <wsdl:message name="JK_BTNADDRESSSoapOut">
+    <wsdl:part name="parameters" element="tns:JK_BTNADDRESSResponse" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPADDRESSSoapIn">
+    <wsdl:part name="parameters" element="tns:QN_CORPADDRESS" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPADDRESSSoapOut">
+    <wsdl:part name="parameters" element="tns:QN_CORPADDRESSResponse" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISADDRESSINFOSoapIn">
+    <wsdl:part name="parameters" element="tns:BTN_HISADDRESSINFO" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISADDRESSINFOSoapOut">
+    <wsdl:part name="parameters" element="tns:BTN_HISADDRESSINFOResponse" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPCORPINFOSoapIn">
+    <wsdl:part name="parameters" element="tns:QN_CORPCORPINFO" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPCORPINFOSoapOut">
+    <wsdl:part name="parameters" element="tns:QN_CORPCORPINFOResponse" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISCORPINFOSoapIn">
+    <wsdl:part name="parameters" element="tns:BTN_HISCORPINFO" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISCORPINFOSoapOut">
+    <wsdl:part name="parameters" element="tns:BTN_HISCORPINFOResponse" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERSSoapIn">
+    <wsdl:part name="parameters" element="tns:QN_TBR_ORDERS" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERSSoapOut">
+    <wsdl:part name="parameters" element="tns:QN_TBR_ORDERSResponse" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNRETURNORDERNOSoapIn">
+    <wsdl:part name="parameters" element="tns:PT_JK_BTNRETURNORDERNO" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNRETURNORDERNOSoapOut">
+    <wsdl:part name="parameters" element="tns:PT_JK_BTNRETURNORDERNOResponse" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERS_QRSoapIn">
+    <wsdl:part name="parameters" element="tns:QN_TBR_ORDERS_QR" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERS_QRSoapOut">
+    <wsdl:part name="parameters" element="tns:QN_TBR_ORDERS_QRResponse" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNSETORDERQRSoapIn">
+    <wsdl:part name="parameters" element="tns:PT_JK_BTNSETORDERQR" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNSETORDERQRSoapOut">
+    <wsdl:part name="parameters" element="tns:PT_JK_BTNSETORDERQRResponse" />
+  </wsdl:message>
+  <wsdl:message name="QN_GETORDERATIONSoapIn">
+    <wsdl:part name="parameters" element="tns:QN_GETORDERATION" />
+  </wsdl:message>
+  <wsdl:message name="QN_GETORDERATIONSoapOut">
+    <wsdl:part name="parameters" element="tns:QN_GETORDERATIONResponse" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNORDERRETURNADDSoapIn">
+    <wsdl:part name="parameters" element="tns:PT_JK_BTNORDERRETURNADD" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNORDERRETURNADDSoapOut">
+    <wsdl:part name="parameters" element="tns:PT_JK_BTNORDERRETURNADDResponse" />
+  </wsdl:message>
+  <wsdl:message name="BTN_EDITPASSSoapIn">
+    <wsdl:part name="parameters" element="tns:BTN_EDITPASS" />
+  </wsdl:message>
+  <wsdl:message name="BTN_EDITPASSSoapOut">
+    <wsdl:part name="parameters" element="tns:BTN_EDITPASSResponse" />
+  </wsdl:message>
+  <wsdl:message name="HelloWorldHttpGetIn" />
+  <wsdl:message name="HelloWorldHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="V6_LoginHttpGetIn">
+    <wsdl:part name="UserName" type="s:string" />
+    <wsdl:part name="PassWord" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="V6_LoginHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GETPERSONHttpGetIn" />
+  <wsdl:message name="GETPERSONHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNCORPGOODSINFOHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="orderXML" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNCORPGOODSINFOHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPGOODSINFOHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Parastr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPGOODSINFOHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISGOODSINFOHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISGOODSINFOHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="JK_BTNADDRESSHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="JK_BTNADDRESSHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPADDRESSHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPADDRESSHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISADDRESSINFOHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISADDRESSINFOHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPCORPINFOHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Parastr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPCORPINFOHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISCORPINFOHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISCORPINFOHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERSHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Parastr" type="s:string" />
+    <wsdl:part name="WebPar" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERSHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNRETURNORDERNOHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Opcode" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNRETURNORDERNOHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERS_QRHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERS_QRHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNSETORDERQRHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNSETORDERQRHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_GETORDERATIONHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Par" type="s:string" />
+    <wsdl:part name="WebPar" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_GETORDERATIONHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNORDERRETURNADDHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNORDERRETURNADDHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_EDITPASSHttpGetIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_EDITPASSHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="HelloWorldHttpPostIn" />
+  <wsdl:message name="HelloWorldHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="V6_LoginHttpPostIn">
+    <wsdl:part name="UserName" type="s:string" />
+    <wsdl:part name="PassWord" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="V6_LoginHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GETPERSONHttpPostIn" />
+  <wsdl:message name="GETPERSONHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNCORPGOODSINFOHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="orderXML" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNCORPGOODSINFOHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPGOODSINFOHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Parastr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPGOODSINFOHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISGOODSINFOHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISGOODSINFOHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="JK_BTNADDRESSHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="JK_BTNADDRESSHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPADDRESSHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPADDRESSHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISADDRESSINFOHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISADDRESSINFOHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPCORPINFOHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Parastr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_CORPCORPINFOHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISCORPINFOHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_HISCORPINFOHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERSHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Parastr" type="s:string" />
+    <wsdl:part name="WebPar" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERSHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNRETURNORDERNOHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Opcode" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNRETURNORDERNOHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERS_QRHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_TBR_ORDERS_QRHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNSETORDERQRHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNSETORDERQRHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_GETORDERATIONHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Par" type="s:string" />
+    <wsdl:part name="WebPar" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="QN_GETORDERATIONHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNORDERRETURNADDHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PT_JK_BTNORDERRETURNADDHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_EDITPASSHttpPostIn">
+    <wsdl:part name="UserId" type="s:string" />
+    <wsdl:part name="Items" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BTN_EDITPASSHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:portType name="ServiceSoap">
+    <wsdl:operation name="HelloWorld">
+      <wsdl:input message="tns:HelloWorldSoapIn" />
+      <wsdl:output message="tns:HelloWorldSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="V6_Login">
+      <wsdl:input message="tns:V6_LoginSoapIn" />
+      <wsdl:output message="tns:V6_LoginSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GETPERSON">
+      <wsdl:input message="tns:GETPERSONSoapIn" />
+      <wsdl:output message="tns:GETPERSONSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNCORPGOODSINFO">
+      <wsdl:input message="tns:PT_JK_BTNCORPGOODSINFOSoapIn" />
+      <wsdl:output message="tns:PT_JK_BTNCORPGOODSINFOSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPGOODSINFO">
+      <wsdl:input message="tns:QN_CORPGOODSINFOSoapIn" />
+      <wsdl:output message="tns:QN_CORPGOODSINFOSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISGOODSINFO">
+      <wsdl:input message="tns:BTN_HISGOODSINFOSoapIn" />
+      <wsdl:output message="tns:BTN_HISGOODSINFOSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="JK_BTNADDRESS">
+      <wsdl:input message="tns:JK_BTNADDRESSSoapIn" />
+      <wsdl:output message="tns:JK_BTNADDRESSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPADDRESS">
+      <wsdl:input message="tns:QN_CORPADDRESSSoapIn" />
+      <wsdl:output message="tns:QN_CORPADDRESSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISADDRESSINFO">
+      <wsdl:input message="tns:BTN_HISADDRESSINFOSoapIn" />
+      <wsdl:output message="tns:BTN_HISADDRESSINFOSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPCORPINFO">
+      <wsdl:input message="tns:QN_CORPCORPINFOSoapIn" />
+      <wsdl:output message="tns:QN_CORPCORPINFOSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISCORPINFO">
+      <wsdl:input message="tns:BTN_HISCORPINFOSoapIn" />
+      <wsdl:output message="tns:BTN_HISCORPINFOSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS">
+      <wsdl:input message="tns:QN_TBR_ORDERSSoapIn" />
+      <wsdl:output message="tns:QN_TBR_ORDERSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNRETURNORDERNO">
+      <wsdl:input message="tns:PT_JK_BTNRETURNORDERNOSoapIn" />
+      <wsdl:output message="tns:PT_JK_BTNRETURNORDERNOSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS_QR">
+      <wsdl:input message="tns:QN_TBR_ORDERS_QRSoapIn" />
+      <wsdl:output message="tns:QN_TBR_ORDERS_QRSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNSETORDERQR">
+      <wsdl:input message="tns:PT_JK_BTNSETORDERQRSoapIn" />
+      <wsdl:output message="tns:PT_JK_BTNSETORDERQRSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_GETORDERATION">
+      <wsdl:input message="tns:QN_GETORDERATIONSoapIn" />
+      <wsdl:output message="tns:QN_GETORDERATIONSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNORDERRETURNADD">
+      <wsdl:input message="tns:PT_JK_BTNORDERRETURNADDSoapIn" />
+      <wsdl:output message="tns:PT_JK_BTNORDERRETURNADDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_EDITPASS">
+      <wsdl:input message="tns:BTN_EDITPASSSoapIn" />
+      <wsdl:output message="tns:BTN_EDITPASSSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="ServiceHttpGet">
+    <wsdl:operation name="HelloWorld">
+      <wsdl:input message="tns:HelloWorldHttpGetIn" />
+      <wsdl:output message="tns:HelloWorldHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="V6_Login">
+      <wsdl:input message="tns:V6_LoginHttpGetIn" />
+      <wsdl:output message="tns:V6_LoginHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GETPERSON">
+      <wsdl:input message="tns:GETPERSONHttpGetIn" />
+      <wsdl:output message="tns:GETPERSONHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNCORPGOODSINFO">
+      <wsdl:input message="tns:PT_JK_BTNCORPGOODSINFOHttpGetIn" />
+      <wsdl:output message="tns:PT_JK_BTNCORPGOODSINFOHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPGOODSINFO">
+      <wsdl:input message="tns:QN_CORPGOODSINFOHttpGetIn" />
+      <wsdl:output message="tns:QN_CORPGOODSINFOHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISGOODSINFO">
+      <wsdl:input message="tns:BTN_HISGOODSINFOHttpGetIn" />
+      <wsdl:output message="tns:BTN_HISGOODSINFOHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="JK_BTNADDRESS">
+      <wsdl:input message="tns:JK_BTNADDRESSHttpGetIn" />
+      <wsdl:output message="tns:JK_BTNADDRESSHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPADDRESS">
+      <wsdl:input message="tns:QN_CORPADDRESSHttpGetIn" />
+      <wsdl:output message="tns:QN_CORPADDRESSHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISADDRESSINFO">
+      <wsdl:input message="tns:BTN_HISADDRESSINFOHttpGetIn" />
+      <wsdl:output message="tns:BTN_HISADDRESSINFOHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPCORPINFO">
+      <wsdl:input message="tns:QN_CORPCORPINFOHttpGetIn" />
+      <wsdl:output message="tns:QN_CORPCORPINFOHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISCORPINFO">
+      <wsdl:input message="tns:BTN_HISCORPINFOHttpGetIn" />
+      <wsdl:output message="tns:BTN_HISCORPINFOHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS">
+      <wsdl:input message="tns:QN_TBR_ORDERSHttpGetIn" />
+      <wsdl:output message="tns:QN_TBR_ORDERSHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNRETURNORDERNO">
+      <wsdl:input message="tns:PT_JK_BTNRETURNORDERNOHttpGetIn" />
+      <wsdl:output message="tns:PT_JK_BTNRETURNORDERNOHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS_QR">
+      <wsdl:input message="tns:QN_TBR_ORDERS_QRHttpGetIn" />
+      <wsdl:output message="tns:QN_TBR_ORDERS_QRHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNSETORDERQR">
+      <wsdl:input message="tns:PT_JK_BTNSETORDERQRHttpGetIn" />
+      <wsdl:output message="tns:PT_JK_BTNSETORDERQRHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_GETORDERATION">
+      <wsdl:input message="tns:QN_GETORDERATIONHttpGetIn" />
+      <wsdl:output message="tns:QN_GETORDERATIONHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNORDERRETURNADD">
+      <wsdl:input message="tns:PT_JK_BTNORDERRETURNADDHttpGetIn" />
+      <wsdl:output message="tns:PT_JK_BTNORDERRETURNADDHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_EDITPASS">
+      <wsdl:input message="tns:BTN_EDITPASSHttpGetIn" />
+      <wsdl:output message="tns:BTN_EDITPASSHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="ServiceHttpPost">
+    <wsdl:operation name="HelloWorld">
+      <wsdl:input message="tns:HelloWorldHttpPostIn" />
+      <wsdl:output message="tns:HelloWorldHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="V6_Login">
+      <wsdl:input message="tns:V6_LoginHttpPostIn" />
+      <wsdl:output message="tns:V6_LoginHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GETPERSON">
+      <wsdl:input message="tns:GETPERSONHttpPostIn" />
+      <wsdl:output message="tns:GETPERSONHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNCORPGOODSINFO">
+      <wsdl:input message="tns:PT_JK_BTNCORPGOODSINFOHttpPostIn" />
+      <wsdl:output message="tns:PT_JK_BTNCORPGOODSINFOHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPGOODSINFO">
+      <wsdl:input message="tns:QN_CORPGOODSINFOHttpPostIn" />
+      <wsdl:output message="tns:QN_CORPGOODSINFOHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISGOODSINFO">
+      <wsdl:input message="tns:BTN_HISGOODSINFOHttpPostIn" />
+      <wsdl:output message="tns:BTN_HISGOODSINFOHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="JK_BTNADDRESS">
+      <wsdl:input message="tns:JK_BTNADDRESSHttpPostIn" />
+      <wsdl:output message="tns:JK_BTNADDRESSHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPADDRESS">
+      <wsdl:input message="tns:QN_CORPADDRESSHttpPostIn" />
+      <wsdl:output message="tns:QN_CORPADDRESSHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISADDRESSINFO">
+      <wsdl:input message="tns:BTN_HISADDRESSINFOHttpPostIn" />
+      <wsdl:output message="tns:BTN_HISADDRESSINFOHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPCORPINFO">
+      <wsdl:input message="tns:QN_CORPCORPINFOHttpPostIn" />
+      <wsdl:output message="tns:QN_CORPCORPINFOHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISCORPINFO">
+      <wsdl:input message="tns:BTN_HISCORPINFOHttpPostIn" />
+      <wsdl:output message="tns:BTN_HISCORPINFOHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS">
+      <wsdl:input message="tns:QN_TBR_ORDERSHttpPostIn" />
+      <wsdl:output message="tns:QN_TBR_ORDERSHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNRETURNORDERNO">
+      <wsdl:input message="tns:PT_JK_BTNRETURNORDERNOHttpPostIn" />
+      <wsdl:output message="tns:PT_JK_BTNRETURNORDERNOHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS_QR">
+      <wsdl:input message="tns:QN_TBR_ORDERS_QRHttpPostIn" />
+      <wsdl:output message="tns:QN_TBR_ORDERS_QRHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNSETORDERQR">
+      <wsdl:input message="tns:PT_JK_BTNSETORDERQRHttpPostIn" />
+      <wsdl:output message="tns:PT_JK_BTNSETORDERQRHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="QN_GETORDERATION">
+      <wsdl:input message="tns:QN_GETORDERATIONHttpPostIn" />
+      <wsdl:output message="tns:QN_GETORDERATIONHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNORDERRETURNADD">
+      <wsdl:input message="tns:PT_JK_BTNORDERRETURNADDHttpPostIn" />
+      <wsdl:output message="tns:PT_JK_BTNORDERRETURNADDHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BTN_EDITPASS">
+      <wsdl:input message="tns:BTN_EDITPASSHttpPostIn" />
+      <wsdl:output message="tns:BTN_EDITPASSHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ServiceSoap" type="tns:ServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="HelloWorld">
+      <soap:operation soapAction="http://tempuri.org/HelloWorld" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="V6_Login">
+      <soap:operation soapAction="http://tempuri.org/V6_Login" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETPERSON">
+      <soap:operation soapAction="http://tempuri.org/GETPERSON" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNCORPGOODSINFO">
+      <soap:operation soapAction="http://tempuri.org/PT_JK_BTNCORPGOODSINFO" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPGOODSINFO">
+      <soap:operation soapAction="http://tempuri.org/QN_CORPGOODSINFO" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISGOODSINFO">
+      <soap:operation soapAction="http://tempuri.org/BTN_HISGOODSINFO" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="JK_BTNADDRESS">
+      <soap:operation soapAction="http://tempuri.org/JK_BTNADDRESS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPADDRESS">
+      <soap:operation soapAction="http://tempuri.org/QN_CORPADDRESS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISADDRESSINFO">
+      <soap:operation soapAction="http://tempuri.org/BTN_HISADDRESSINFO" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPCORPINFO">
+      <soap:operation soapAction="http://tempuri.org/QN_CORPCORPINFO" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISCORPINFO">
+      <soap:operation soapAction="http://tempuri.org/BTN_HISCORPINFO" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS">
+      <soap:operation soapAction="http://tempuri.org/QN_TBR_ORDERS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNRETURNORDERNO">
+      <soap:operation soapAction="http://tempuri.org/PT_JK_BTNRETURNORDERNO" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS_QR">
+      <soap:operation soapAction="http://tempuri.org/QN_TBR_ORDERS_QR" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNSETORDERQR">
+      <soap:operation soapAction="http://tempuri.org/PT_JK_BTNSETORDERQR" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_GETORDERATION">
+      <soap:operation soapAction="http://tempuri.org/QN_GETORDERATION" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNORDERRETURNADD">
+      <soap:operation soapAction="http://tempuri.org/PT_JK_BTNORDERRETURNADD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_EDITPASS">
+      <soap:operation soapAction="http://tempuri.org/BTN_EDITPASS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ServiceSoap12" type="tns:ServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="HelloWorld">
+      <soap12:operation soapAction="http://tempuri.org/HelloWorld" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="V6_Login">
+      <soap12:operation soapAction="http://tempuri.org/V6_Login" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETPERSON">
+      <soap12:operation soapAction="http://tempuri.org/GETPERSON" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNCORPGOODSINFO">
+      <soap12:operation soapAction="http://tempuri.org/PT_JK_BTNCORPGOODSINFO" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPGOODSINFO">
+      <soap12:operation soapAction="http://tempuri.org/QN_CORPGOODSINFO" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISGOODSINFO">
+      <soap12:operation soapAction="http://tempuri.org/BTN_HISGOODSINFO" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="JK_BTNADDRESS">
+      <soap12:operation soapAction="http://tempuri.org/JK_BTNADDRESS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPADDRESS">
+      <soap12:operation soapAction="http://tempuri.org/QN_CORPADDRESS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISADDRESSINFO">
+      <soap12:operation soapAction="http://tempuri.org/BTN_HISADDRESSINFO" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPCORPINFO">
+      <soap12:operation soapAction="http://tempuri.org/QN_CORPCORPINFO" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISCORPINFO">
+      <soap12:operation soapAction="http://tempuri.org/BTN_HISCORPINFO" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS">
+      <soap12:operation soapAction="http://tempuri.org/QN_TBR_ORDERS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNRETURNORDERNO">
+      <soap12:operation soapAction="http://tempuri.org/PT_JK_BTNRETURNORDERNO" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS_QR">
+      <soap12:operation soapAction="http://tempuri.org/QN_TBR_ORDERS_QR" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNSETORDERQR">
+      <soap12:operation soapAction="http://tempuri.org/PT_JK_BTNSETORDERQR" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_GETORDERATION">
+      <soap12:operation soapAction="http://tempuri.org/QN_GETORDERATION" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNORDERRETURNADD">
+      <soap12:operation soapAction="http://tempuri.org/PT_JK_BTNORDERRETURNADD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_EDITPASS">
+      <soap12:operation soapAction="http://tempuri.org/BTN_EDITPASS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ServiceHttpGet" type="tns:ServiceHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="HelloWorld">
+      <http:operation location="/HelloWorld" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="V6_Login">
+      <http:operation location="/V6_Login" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETPERSON">
+      <http:operation location="/GETPERSON" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNCORPGOODSINFO">
+      <http:operation location="/PT_JK_BTNCORPGOODSINFO" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPGOODSINFO">
+      <http:operation location="/QN_CORPGOODSINFO" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISGOODSINFO">
+      <http:operation location="/BTN_HISGOODSINFO" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="JK_BTNADDRESS">
+      <http:operation location="/JK_BTNADDRESS" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPADDRESS">
+      <http:operation location="/QN_CORPADDRESS" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISADDRESSINFO">
+      <http:operation location="/BTN_HISADDRESSINFO" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPCORPINFO">
+      <http:operation location="/QN_CORPCORPINFO" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISCORPINFO">
+      <http:operation location="/BTN_HISCORPINFO" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS">
+      <http:operation location="/QN_TBR_ORDERS" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNRETURNORDERNO">
+      <http:operation location="/PT_JK_BTNRETURNORDERNO" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS_QR">
+      <http:operation location="/QN_TBR_ORDERS_QR" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNSETORDERQR">
+      <http:operation location="/PT_JK_BTNSETORDERQR" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_GETORDERATION">
+      <http:operation location="/QN_GETORDERATION" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNORDERRETURNADD">
+      <http:operation location="/PT_JK_BTNORDERRETURNADD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_EDITPASS">
+      <http:operation location="/BTN_EDITPASS" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ServiceHttpPost" type="tns:ServiceHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="HelloWorld">
+      <http:operation location="/HelloWorld" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="V6_Login">
+      <http:operation location="/V6_Login" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETPERSON">
+      <http:operation location="/GETPERSON" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNCORPGOODSINFO">
+      <http:operation location="/PT_JK_BTNCORPGOODSINFO" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPGOODSINFO">
+      <http:operation location="/QN_CORPGOODSINFO" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISGOODSINFO">
+      <http:operation location="/BTN_HISGOODSINFO" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="JK_BTNADDRESS">
+      <http:operation location="/JK_BTNADDRESS" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPADDRESS">
+      <http:operation location="/QN_CORPADDRESS" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISADDRESSINFO">
+      <http:operation location="/BTN_HISADDRESSINFO" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_CORPCORPINFO">
+      <http:operation location="/QN_CORPCORPINFO" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_HISCORPINFO">
+      <http:operation location="/BTN_HISCORPINFO" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS">
+      <http:operation location="/QN_TBR_ORDERS" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNRETURNORDERNO">
+      <http:operation location="/PT_JK_BTNRETURNORDERNO" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_TBR_ORDERS_QR">
+      <http:operation location="/QN_TBR_ORDERS_QR" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNSETORDERQR">
+      <http:operation location="/PT_JK_BTNSETORDERQR" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QN_GETORDERATION">
+      <http:operation location="/QN_GETORDERATION" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PT_JK_BTNORDERRETURNADD">
+      <http:operation location="/PT_JK_BTNORDERRETURNADD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BTN_EDITPASS">
+      <http:operation location="/BTN_EDITPASS" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Service">
+    <wsdl:port name="ServiceSoap" binding="tns:ServiceSoap">
+      <soap:address location="http://10.8.10.27:8083/wareservice/service.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ServiceSoap12" binding="tns:ServiceSoap12">
+      <soap12:address location="http://10.8.10.27:8083/wareservice/service.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ServiceHttpGet" binding="tns:ServiceHttpGet">
+      <http:address location="http://10.8.10.27:8083/wareservice/service.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ServiceHttpPost" binding="tns:ServiceHttpPost">
+      <http:address location="http://10.8.10.27:8083/wareservice/service.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

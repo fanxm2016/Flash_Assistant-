@@ -1,0 +1,83 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>药事管理服务网</title>
+    <script>mms.js</script>
+</head>
+<body>
+    <form id="form1" runat="server" style="margin: 0px;" autocomplete="off">
+        <asp:ScriptManager ID="ScriptManager1" runat="server">
+        </asp:ScriptManager>
+        <div align="center">
+            <table border="0" cellpadding="0" cellspacing="0" width="99%">
+                <tr>
+                    <td align="left" valign="top">
+                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                            <tr>
+                                <td align="left" width="50%" height="65" class="TopLinkCall">
+                                    <table border="0" cellpadding="0" cellspacing="0">
+                                        <tr>
+                                            <td><asp:Image ID="imglogo" runat="server" ImageUrl="~/App_Themes/Blue/Images/logo.png" Width="60" Height="60" BorderWidth="0" /></td>
+                                            <td align="left" valign="middle">医院供应链延伸服务管理系统V1.0</td>
+                                        </tr>
+                                    </table>
+                                     </td>
+                                <td align="left" width="30%">
+                                    <asp:Label ID="L_UserName" runat="server" CssClass="TopName"></asp:Label></td>
+                                <td align="right" width="20%" style="padding-right: 10px">
+                                    <asp:LinkButton ID="L_OutLogin" runat="server" Text="退出登录" CssClass="outlogin" OnClick="L_OutLogin_Click"></asp:LinkButton></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" valign="top" class="titleback">
+                        <table border="0" cellpadding="0" cellspacing="0">
+                            <tr>
+                                <td width="80" align="center" height="38" valign="middle" id="div_sy" runat="server"
+                                    class="Toptitle">品种对应
+                                </td>
+                                <td width="100" align="center" height="38" valign="middle" id="div_ddsy" runat="server"
+                                    class="Toptitle">订单品种对应
+                                </td>
+                                <td width="100" align="center" height="38" id="div_ysj" runat="server" valign="middle"
+                                    class="Toptitle">订单确认
+                                </td>
+                                <td width="100" align="center" height="50" valign="middle" class="Toptitle"
+                                    id="div_wyyx" runat="server">密码修改
+                                </td>
+                                <%--<td width="150" id="div_sycs" runat="server" align="center" height="38" valign="middle"
+                                    class="Toptitle">品种对应修改
+                                </td>--%>
+                                <%--<td width="100" id="div_hzzq" runat="server" align="center" height="50" valign="middle"
+                                    class="Toptitle">到货确认
+                                </td>--%>
+                                <td width="100" id="div_ddcx" runat="server" align="center" height="50" valign="middle"
+                                    class="Toptitle">订单查询
+                                </td>
+                                <td width="100" id="div_ddfh" runat="server" align="center" height="50" valign="middle"
+                                    class="Toptitle">省平台返回订单
+                                </td>
+                                 <td width="100" id="div_qydy" runat="server" align="center" height="50" valign="middle"
+                                    class="Toptitle">供应商管理
+                                </td>
+                                <td width="100" id="div_shqr" runat="server" align="center" height="50" valign="middle"
+                                    class="Toptitle">收货确认
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" valign="top">
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </form>
+</body>
+</html>
